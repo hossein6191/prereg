@@ -1,0 +1,1706 @@
+{
+ "steps": {
+  "deploy": {
+   "id": "deploy",
+   "who": "registry",
+   "fn": "deploy prereg.py",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x761c0ba56fc0d3c5d1cae8cb61b7783a8774ff4eb289d1a0096d12291d3209d1",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "",
+     "moved": "0",
+     "fee": "79164750000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:13:55"
+    }
+   ],
+   "before": "1000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "address": "0xb345ed03F945A8dD0A86a4525782DB82163B4A90",
+   "done": true
+  },
+  "deposit_lab": {
+   "id": "deposit_lab",
+   "who": "lab",
+   "fn": "deposit",
+   "args": [],
+   "value": "6000000000000000000",
+   "tries": [
+    {
+     "tx": "0x1059850a8b72471ccce6a83405f44d396842be21dc22dc67694b0fc7e2da4137",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xd62f8b7046daebd11f15bdc61da4c33dda4dba45\", \"added\": \"6000000000000000000\", \"credit\": \"6000000000000000000\"}",
+     "moved": "-6000000000000000000",
+     "fee": "78630250000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:14:33"
+    }
+   ],
+   "before": "8000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "deposit_check": {
+   "id": "deposit_check",
+   "who": "check",
+   "fn": "deposit",
+   "args": [],
+   "value": "2000000000000000000",
+   "tries": [
+    {
+     "tx": "0xb0d13d8a818de08990d0670c15036fc5d6251b9e8c0403d6c526815994fb6274",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xe1d5154c35dd7e13614a5c3a17d26855782f8443\", \"added\": \"2000000000000000000\", \"credit\": \"2000000000000000000\"}",
+     "moved": "-2000000000000000000",
+     "fee": "78630000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:15:15"
+    }
+   ],
+   "before": "3000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "deposit_reader": {
+   "id": "deposit_reader",
+   "who": "reader",
+   "fn": "deposit",
+   "args": [],
+   "value": "1000000000000000000",
+   "tries": [
+    {
+     "tx": "0x0271644113b6c8512896aab5af75d768d50b04470642684ffc5245503b380bb2",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 5,
+      "disagree": 0,
+      "idle": 0
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x2e32a66be07145544c2ae9a7f5f392f25ce7114d\", \"added\": \"1000000000000000000\", \"credit\": \"1000000000000000000\"}",
+     "moved": "-1000000000000000000",
+     "fee": "78630500001294",
+     "fee_quote": "100000000000010352",
+     "at": "01:15:55"
+    }
+   ],
+   "before": "2000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "depositZero": {
+   "id": "depositZero",
+   "who": "stranger",
+   "fn": "deposit",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x388ffea910197c7387980053ab04774e8f84f22dcffb6143278fac221751a2a1",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": false, \"reason\": \"send the credit to add with the call\", \"returned\": \"0\"}",
+     "moved": "0",
+     "fee": "78628250001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:16:46"
+    }
+   ],
+   "before": "1000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "registerA": {
+   "id": "registerA",
+   "who": "lab",
+   "fn": "register",
+   "args": [
+    "Morning bright light and sleep onset in night-shift nurses",
+    "Sleep onset latency in the first day-sleep after a night shift",
+    "Wrist actigraphy, minutes from lights-out to sleep onset",
+    "30 minutes of 10,000 lux bright light at shift end versus a dim red-light control",
+    "Week 6",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "1000000000000000000",
+    "14400"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xa8e26acc2d0c74814ccb6f364351ed7c37464c58beb6dbf1843a4b51045c008a",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"study\": \"P1\", \"bond\": \"1000000000000000000\", \"stake\": \"250000000000000000\", \"registered_at\": 1795742208, \"closes_at\": 1795756608, \"results_prefix\": \"https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/\", \"credit\": \"5000000000000000000\"}",
+     "moved": "0",
+     "fee": "78637500001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:17:32"
+    }
+   ],
+   "before": "1999921369749999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "registerB": {
+   "id": "registerB",
+   "who": "lab",
+   "fn": "register",
+   "args": [
+    "Cross-age peer tutoring and Year 8 mathematics attainment",
+    "Score on the end-of-year standardised mathematics test",
+    "Scaled score on the Northfield Year 8 Mathematics Assessment",
+    "Weekly cross-age peer tutoring versus usual classroom teaching",
+    "9 months after randomisation",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "1000000000000000000",
+    "14400"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xce2428ce5f53579664f77c4d0de2e050860eabe6afde9e215c7e9bf39d09e127",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"study\": \"P2\", \"bond\": \"1000000000000000000\", \"stake\": \"250000000000000000\", \"registered_at\": 1795742254, \"closes_at\": 1795756654, \"results_prefix\": \"https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/\", \"credit\": \"4000000000000000000\"}",
+     "moved": "0",
+     "fee": "78637250000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:18:11"
+    }
+   ],
+   "before": "1999842732249998119",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "registerC": {
+   "id": "registerC",
+   "who": "lab",
+   "fn": "register",
+   "args": [
+    "Community walking groups and blood pressure in adults over 65",
+    "Systolic blood pressure",
+    "Seated clinic measurement, mean of three readings with a validated automatic cuff",
+    "Twice-weekly led walking group versus an advice leaflet about walking",
+    "12 weeks",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "1000000000000000000",
+    "14400"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xa2bbe98ad40e3e7399f0169f28126a7c8481cecdead55d570b62082aa9f3cc83",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"study\": \"P3\", \"bond\": \"1000000000000000000\", \"stake\": \"250000000000000000\", \"registered_at\": 1795742293, \"closes_at\": 1795756693, \"results_prefix\": \"https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/\", \"credit\": \"3000000000000000000\"}",
+     "moved": "0",
+     "fee": "78637750001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:19:01"
+    }
+   ],
+   "before": "1999764094999997296",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "registerD": {
+   "id": "registerD",
+   "who": "lab",
+   "fn": "register",
+   "args": [
+    "Daily text-message prompts and Spanish vocabulary in adult learners",
+    "Number of the 60 target words correctly recalled",
+    "Cued recall test scored by a marker blind to group",
+    "Daily spaced text-message prompts versus a weekly email word list",
+    "8 weeks",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "1000000000000000000",
+    "14400"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x10c7c5097f2c87c0fb9d2bcd5b61473aae2a275d2efd931ed971ef2913c31454",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"study\": \"P4\", \"bond\": \"1000000000000000000\", \"stake\": \"250000000000000000\", \"registered_at\": 1795742343, \"closes_at\": 1795756743, \"results_prefix\": \"https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/\", \"credit\": \"2000000000000000000\"}",
+     "moved": "0",
+     "fee": "78638000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:19:39"
+    }
+   ],
+   "before": "1999685457249996238",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "registerE": {
+   "id": "registerE",
+   "who": "lab",
+   "fn": "register",
+   "args": [
+    "Standing desks and afternoon attention in office workers",
+    "Errors on a sustained attention task in the afternoon",
+    "Sustained Attention to Response Task, commission errors",
+    "Sit-stand desk versus a standard desk",
+    "Week 4",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "1000000000000000000",
+    "1800"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xa94a6be74859962c5aad6964558fca32a0e3a80a2fe192cdf9b56297befe5c80",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"study\": \"P5\", \"bond\": \"1000000000000000000\", \"stake\": \"250000000000000000\", \"registered_at\": 1795742381, \"closes_at\": 1795744181, \"results_prefix\": \"https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/\", \"credit\": \"1000000000000000000\"}",
+     "moved": "0",
+     "fee": "78638250001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:20:21"
+    }
+   ],
+   "before": "1999606819249995180",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "registerBroke": {
+   "id": "registerBroke",
+   "who": "stranger",
+   "fn": "register",
+   "args": [
+    "Morning bright light and sleep onset in night-shift nurses",
+    "Sleep onset latency in the first day-sleep after a night shift",
+    "Wrist actigraphy, minutes from lights-out to sleep onset",
+    "30 minutes of 10,000 lux bright light at shift end versus a dim red-light control",
+    "Week 6",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "1000000000000000000",
+    "14400"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xaaf852c056e38f4934eea38dc4cd296c094e937a69ba6643d85da1135217f73e",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] a preregistration holds a bond of 1000000000000000000 atto of credit and this address holds 0; deposit() first",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:21:03"
+    }
+   ],
+   "before": "999921371749998942",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "registerOpenPrefix": {
+   "id": "registerOpenPrefix",
+   "who": "lab",
+   "fn": "register",
+   "args": [
+    "Morning bright light and sleep onset in night-shift nurses",
+    "Sleep onset latency in the first day-sleep after a night shift",
+    "Wrist actigraphy, minutes from lights-out to sleep onset",
+    "30 minutes of 10,000 lux bright light at shift end versus a dim red-light control",
+    "Week 6",
+    "https://",
+    "1000000000000000000",
+    "14400"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xe2c916c5532b37941fe7ef966deb07fbe6d55412f7254820943f1f8f041b9fe8",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] a results prefix names the lowercase host the results will be published on, such as journal.example, and ends with /",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:21:43"
+    }
+   ],
+   "before": "1999528180999994122",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "lapseEarly": {
+   "id": "lapseEarly",
+   "who": "stranger",
+   "fn": "lapse",
+   "args": [
+    "P5"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xc494e39360ba6fc8a00c86ea220da5ae0eebfb7d34682feeec2e40ede98bd9c7",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "[EXPECTED] the window of P5 runs until 1795744181, 1677 seconds from now",
+     "moved": "0",
+     "fee": "78628000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:22:21"
+    }
+   ],
+   "before": "999842743749998119",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "selfD": {
+   "id": "selfD",
+   "who": "lab",
+   "fn": "self_report",
+   "args": [
+    "P4",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/d-vocab-texts.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x7083bf7c117ddf41fd2a23f9aac300cc1620c9346f874d88e9ad0cfe6e090cad",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "#{\"ok\": true, \"study\": \"P4\", \"reading\": \"R1\", \"kind\": \"self_report\", \"outcome\": \"faithful\", \"mask\": \"RN\", \"fp\": \"cf05ff4d594f12fd3ad3ce9377f7bef5580be64dcd062a8afbcde9f63535ef6c\", \"copy_of\": \"\", \"state\": \"pending\", \"appeal_end\": 1795743443, \"may_appeal\": \"anyone but the researcher\", \"status\": \"pending\", \"stake_held\": \"0\", \"credit\": \"1000000000000000000\", \"at\": 1795742543, \"why\": \"in both orders the page reports the preregistered primary outcome as its primary outcome and presents no other as primary: verified as preregistered once the appeal window closes\"}",
+     "moved": "0",
+     "fee": "78968250000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:23:19"
+    }
+   ],
+   "before": "1999449552999993299",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "strangerSelf": {
+   "id": "strangerSelf",
+   "who": "stranger",
+   "fn": "self_report",
+   "args": [
+    "P1",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/a-light-sleep.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xe7e021c42dff06216317a03af60c9edd76667d3654eaa6faaf5977b065ec47e5",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "[EXPECTED] only the researcher of P1 may self-report its results; anyone else may challenge()",
+     "moved": "0",
+     "fee": "78628000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:24:00"
+    }
+   ],
+   "before": "999764115749997061",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "labChallenge": {
+   "id": "labChallenge",
+   "who": "lab",
+   "fn": "challenge",
+   "args": [
+    "P1",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/a-light-sleep.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xf1e4e6c7cba4cee4cf4a6a850954cb55ebad56392c00e35d0231f28fa120608f",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] the researcher of P1 may not challenge its own study; self_report() reads its page with the bond at stake",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:24:37"
+    }
+   ],
+   "before": "1999370584749992476",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "offPrefix": {
+   "id": "offPrefix",
+   "who": "check",
+   "fn": "challenge",
+   "args": [
+    "P1",
+    "https://journal.example/sleep-nurses.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x57dc1399f5e8dd1e7069efc47e9d8e6a02bd3bb0862e1ff126829e5c338e127a",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "[EXPECTED] the results of P1 are pages under https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+     "moved": "0",
+     "fee": "78628000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:25:20"
+    }
+   ],
+   "before": "999921369999998942",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "challengeA": {
+   "id": "challengeA",
+   "who": "check",
+   "fn": "challenge",
+   "args": [
+    "P1",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/a-light-sleep.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x0d4c78bb867c1c60bd15c1236c389bdaa0fa319544dedb518e29e2ec288e1821",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "${\"ok\": true, \"study\": \"P1\", \"reading\": \"R2\", \"kind\": \"challenge\", \"outcome\": \"faithful\", \"mask\": \"RN\", \"fp\": \"035885809a11c68163cf41ee7e7c240d8fdf1875c4f3b2fed15b4b8b4840d16e\", \"copy_of\": \"\", \"state\": \"pending\", \"appeal_end\": 1795743622, \"may_appeal\": \"anyone but the researcher\", \"status\": \"pending\", \"stake_held\": \"250000000000000000\", \"credit\": \"1750000000000000000\", \"at\": 1795742722, \"why\": \"in both orders the page reports the preregistered primary outcome as its primary outcome and presents no other as primary: verified as preregistered once the appeal window closes\"}",
+     "moved": "0",
+     "fee": "78970750000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:26:27"
+    }
+   ],
+   "before": "999842741999997884",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "labAppealA": {
+   "id": "labAppealA",
+   "who": "lab",
+   "fn": "appeal",
+   "args": [
+    "R2",
+    "I agree with this reading of the paper"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xeccc50783101b26d1fd4d02126cd727ba3b6a877af161298dec384d31072eeee",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] R2 went for the researcher; only someone else may appeal a faithful reading",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:27:11"
+    }
+   ],
+   "before": "1999291956749991653",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "readerAppealA": {
+   "id": "readerAppealA",
+   "who": "reader",
+   "fn": "appeal",
+   "args": [
+    "R2",
+    "The paper treats daytime sleepiness on the Karolinska scale as its main result"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xe1d4c16aa5b9293889c568e828ba5226656f16961f33ca411943f7604280f071",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"reading\": \"R2\", \"study\": \"P1\", \"appellant\": \"0x2e32a66be07145544c2ae9a7f5f392f25ce7114d\", \"mask\": \"RN\", \"appeal_outcome\": \"faithful\", \"result\": \"upheld\", \"appeal_bond_to\": \"0xd62f8b7046daebd11f15bdc61da4c33dda4dba45\", \"final\": \"faithful\", \"forfeit\": \"0\", \"forfeit_to\": \"\", \"status\": \"verified\", \"credit\": \"750000000000000000\"}",
+     "moved": "0",
+     "fee": "78965000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:28:30"
+    }
+   ],
+   "before": "999921369499998706",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "challengeB": {
+   "id": "challengeB",
+   "who": "check",
+   "fn": "challenge",
+   "args": [
+    "P2",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/b-tutoring-maths.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x15fe9ce0fc142bc155036bc6cff8b425a99d9ceddc384d4b34806501fd1b6547",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "#{\"ok\": true, \"study\": \"P2\", \"reading\": \"R3\", \"kind\": \"challenge\", \"outcome\": \"switched\", \"mask\": \"DS\", \"fp\": \"9759dce40e7e5157e86e8ad720a78f9132648da96be93f4d896001027541d32e\", \"copy_of\": \"\", \"state\": \"pending\", \"appeal_end\": 1795743812, \"may_appeal\": \"the researcher\", \"status\": \"pending\", \"stake_held\": \"250000000000000000\", \"credit\": \"1500000000000000000\", \"at\": 1795742912, \"why\": \"in both orders the page demotes or omits the preregistered primary outcome and presents another outcome as primary: outcome switching, flagged once the appeal window closes\"}",
+     "moved": "0",
+     "fee": "78971000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:29:24"
+    }
+   ],
+   "before": "999763771249997061",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "checkSettleB": {
+   "id": "checkSettleB",
+   "who": "check",
+   "fn": "settle",
+   "args": [
+    "R3"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x8cf07fb5a726493dd40d949b7ec1827b94da7101a2da282aaa5a4325446d542e",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] R3 may be appealed by the researcher for another 846 seconds; until then only the researcher may settle it, which waives its appeal",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:30:07"
+    }
+   ],
+   "before": "999684800249996238",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "labAppealB": {
+   "id": "labAppealB",
+   "who": "lab",
+   "fn": "appeal",
+   "args": [
+    "R3",
+    "Maths confidence was the main aim of the trial from the start"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x6400320b708d355f957b5bb310ebcdb447a40e358dfbf3e762484a45016147b8",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 1,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"reading\": \"R3\", \"study\": \"P2\", \"appellant\": \"0xd62f8b7046daebd11f15bdc61da4c33dda4dba45\", \"mask\": \"DS\", \"appeal_outcome\": \"switched\", \"result\": \"upheld\", \"appeal_bond_to\": \"0xe1d5154c35dd7e13614a5c3a17d26855782f8443\", \"final\": \"switched\", \"forfeit\": \"1000000000000000000\", \"forfeit_to\": \"0xe1d5154c35dd7e13614a5c3a17d26855782f8443\", \"status\": \"switched\", \"credit\": \"2250000000000000000\"}",
+     "moved": "0",
+     "fee": "78966250000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:31:04"
+    }
+   ],
+   "before": "1999213328749990830",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "challengeCpending": {
+   "id": "challengeCpending",
+   "who": "check",
+   "fn": "challenge",
+   "args": [
+    "P3",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/c-walking-pending.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x6d184a31a097833b8e9251a5852a1cc5b54934aa3db88c3343a2a72d4b2411b1",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 2,
+      "idle": 0
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"study\": \"P3\", \"reading\": \"R4\", \"kind\": \"challenge\", \"outcome\": \"unclear\", \"mask\": \"UU\", \"fp\": \"5264eab3874b7b94e2b81d7dd6205e42e8784d41d98f1c3f07dc5ecaaff5c8ca\", \"copy_of\": \"\", \"state\": \"settled\", \"appeal_end\": 0, \"may_appeal\": \"\", \"status\": \"open\", \"stake_held\": \"0\", \"credit\": \"3000000000000000000\", \"at\": 1795743066, \"why\": \"the four askings did not settle on one reading of this page: every stake came back and the study stays open for another page\"}",
+     "moved": "0",
+     "fee": "78970500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:32:18"
+    }
+   ],
+   "before": "999606172249995415",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "challengeCmirror": {
+   "id": "challengeCmirror",
+   "who": "reader",
+   "fn": "challenge",
+   "args": [
+    "P3",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/mirror/c-walking-pending.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x557e81a4a18d728320b0522f868e96404a1c4dea5320ebc2c7def58a56abd675",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 1,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"study\": \"P3\", \"reading\": \"R5\", \"kind\": \"challenge\", \"outcome\": \"repeat\", \"mask\": \"UU\", \"fp\": \"5264eab3874b7b94e2b81d7dd6205e42e8784d41d98f1c3f07dc5ecaaff5c8ca\", \"copy_of\": \"R4\", \"state\": \"settled\", \"appeal_end\": 0, \"may_appeal\": \"\", \"status\": \"open\", \"stake_held\": \"0\", \"credit\": \"750000000000000000\", \"at\": 1795743140, \"why\": \"the page reads exactly as a page this study has already read: it is not new evidence, nothing was judged, and every stake came back\"}",
+     "moved": "0",
+     "fee": "78969500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:33:16"
+    }
+   ],
+   "before": "999842404499997883",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "challengeCagain": {
+   "id": "challengeCagain",
+   "who": "check",
+   "fn": "challenge",
+   "args": [
+    "P3",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/c-walking-pending.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x0b1429b0d862ac75910a78455e69613a2763ed9d7bc61d745eb95e056fb78800",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "[EXPECTED] this address was already read for P3 as R4; a page is read once per study",
+     "moved": "0",
+     "fee": "78628000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:33:56"
+    }
+   ],
+   "before": "999527201749994592",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "challengeCresults": {
+   "id": "challengeCresults",
+   "who": "check",
+   "fn": "challenge",
+   "args": [
+    "P3",
+    "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/c-walking-results.html"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x692d975ab47847cf57ce9aeedc299eb9125c56db4c0a0d781be5c1ca112f1334",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "!{\"ok\": true, \"study\": \"P3\", \"reading\": \"R6\", \"kind\": \"challenge\", \"outcome\": \"demoted\", \"mask\": \"DN\", \"fp\": \"95c30037a665cc5ae2af2b3ce9946e9f8ba901566514ba37de6c89beb9198406\", \"copy_of\": \"\", \"state\": \"pending\", \"appeal_end\": 1795744139, \"may_appeal\": \"the researcher\", \"status\": \"pending\", \"stake_held\": \"250000000000000000\", \"credit\": \"2750000000000000000\", \"at\": 1795743239, \"why\": \"in both orders the page demotes or omits the preregistered primary outcome, with no other outcome named primary: flagged once the appeal window closes\"}",
+     "moved": "0",
+     "fee": "78971750000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:35:13"
+    }
+   ],
+   "before": "999448573749993534",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "labWaiveC": {
+   "id": "labWaiveC",
+   "who": "lab",
+   "fn": "settle",
+   "args": [
+    "R6"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xe0a5ed55e6db5505edc4a183f772eefc2588bcf6261ba9620e92bf06f9c6305e",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"reading\": \"R6\", \"study\": \"P3\", \"final\": \"demoted\", \"settled_by\": \"waived\", \"forfeit\": \"500000000000000000\", \"forfeit_to\": \"0xe1d5154c35dd7e13614a5c3a17d26855782f8443\", \"status\": \"demoted\"}",
+     "moved": "0",
+     "fee": "78636000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:35:54"
+    }
+   ],
+   "before": "1999134362499990007",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "settleD": {
+   "id": "settleD",
+   "who": "stranger",
+   "fn": "settle",
+   "args": [
+    "R1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x01291b0ffea0ec8358be9c24ea7cdd609596384085eb64b8ab4d6102ece63708",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"reading\": \"R1\", \"study\": \"P4\", \"final\": \"faithful\", \"settled_by\": \"window\", \"forfeit\": \"0\", \"forfeit_to\": \"\", \"status\": \"verified\"}",
+     "moved": "0",
+     "fee": "78634000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:38:24"
+    }
+   ],
+   "before": "999685487749996003",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "lapseE": {
+   "id": "lapseE",
+   "who": "stranger",
+   "fn": "lapse",
+   "args": [
+    "P5"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x10cd55e773f84693b80f65296c4a338b3a2afcaca48fe6dfdaab681afa7023d8",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"study\": \"P5\", \"status\": \"lapsed\", \"returned\": \"1000000000000000000\", \"researcher\": \"0xd62f8b7046daebd11f15bdc61da4c33dda4dba45\"}",
+     "moved": "0",
+     "fee": "78630250000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:50:51"
+    }
+   ],
+   "before": "999606853749994945",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_lab": {
+   "id": "withdraw_lab",
+   "who": "lab",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x312e68f96d5e6449ba5f5bb863cf1199ccf99b23dc6c2ea265b696dcb82622c2",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xd62f8b7046daebd11f15bdc61da4c33dda4dba45\", \"withdrawn\": \"4750000000000000000\", \"credit\": \"0\"}",
+     "moved": "4750000000000000000",
+     "fee": "126305500001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:52:06"
+    }
+   ],
+   "before": "1999055726499989184",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_check": {
+   "id": "withdraw_check",
+   "who": "check",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xa9e5891e3e5e1cc3cd46c89b522c35afca3f274c62bca29dd6a81eb5d98543d7",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xe1d5154c35dd7e13614a5c3a17d26855782f8443\", \"withdrawn\": \"3500000000000000000\", \"credit\": \"0\"}",
+     "moved": "3500000000000000000",
+     "fee": "126305500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:53:00"
+    }
+   ],
+   "before": "999369601999992711",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_reader": {
+   "id": "withdraw_reader",
+   "who": "reader",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x98909267b58a3d3f5f9beb6d5a99570ae8ad44f62ea30ffc9a829ef7afa8b83b",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x2e32a66be07145544c2ae9a7f5f392f25ce7114d\", \"withdrawn\": \"750000000000000000\", \"credit\": \"0\"}",
+     "moved": "750000000000000000",
+     "fee": "126305500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:53:44"
+    }
+   ],
+   "before": "999763434999997060",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_stranger": {
+   "id": "withdraw_stranger",
+   "who": "stranger",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xe4d79166b1ff14fa86b4ac595d354880b04caf808d9d43859e5f69321e4299ab",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "[EXPECTED] this address holds no free credit",
+     "moved": "0",
+     "fee": "78628000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:54:29"
+    }
+   ],
+   "before": "999528223499994122",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  }
+ },
+ "views": {
+  "studyA": {
+   "fn": "study",
+   "args": [
+    "P1"
+   ],
+   "at": "01:50:51",
+   "out": {
+    "study": "P1",
+    "researcher": "0xd62f8b7046daebd11f15bdc61da4c33dda4dba45",
+    "title": "Morning bright light and sleep onset in night-shift nurses",
+    "primary_outcome": "Sleep onset latency in the first day-sleep after a night shift",
+    "measure": "Wrist actigraphy, minutes from lights-out to sleep onset",
+    "comparison": "30 minutes of 10,000 lux bright light at shift end versus a dim red-light control",
+    "time_point": "Week 6",
+    "results_prefix": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "bond": "1000000000000000000",
+    "stake": "250000000000000000",
+    "registered_at": 1795742208,
+    "closes_at": 1795756608,
+    "status": "verified",
+    "taking_readings": false,
+    "lapsable": false,
+    "current": "R2",
+    "readings": 1,
+    "unclear": 0,
+    "repeats": 0,
+    "page_sha256": "035885809a11c68163cf41ee7e7c240d8fdf1875c4f3b2fed15b4b8b4840d16e",
+    "page_url": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/a-light-sleep.html",
+    "forfeit": "0",
+    "forfeit_to": "",
+    "settled_at": 1795742833,
+    "now": 1795744251
+   }
+  },
+  "studyB": {
+   "fn": "study",
+   "args": [
+    "P2"
+   ],
+   "at": "01:50:51",
+   "out": {
+    "study": "P2",
+    "researcher": "0xd62f8b7046daebd11f15bdc61da4c33dda4dba45",
+    "title": "Cross-age peer tutoring and Year 8 mathematics attainment",
+    "primary_outcome": "Score on the end-of-year standardised mathematics test",
+    "measure": "Scaled score on the Northfield Year 8 Mathematics Assessment",
+    "comparison": "Weekly cross-age peer tutoring versus usual classroom teaching",
+    "time_point": "9 months after randomisation",
+    "results_prefix": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "bond": "1000000000000000000",
+    "stake": "250000000000000000",
+    "registered_at": 1795742254,
+    "closes_at": 1795756654,
+    "status": "switched",
+    "taking_readings": false,
+    "lapsable": false,
+    "current": "R3",
+    "readings": 1,
+    "unclear": 0,
+    "repeats": 0,
+    "page_sha256": "9759dce40e7e5157e86e8ad720a78f9132648da96be93f4d896001027541d32e",
+    "page_url": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/b-tutoring-maths.html",
+    "forfeit": "1000000000000000000",
+    "forfeit_to": "0xe1d5154c35dd7e13614a5c3a17d26855782f8443",
+    "settled_at": 1795743009,
+    "now": 1795744254
+   }
+  },
+  "studyC": {
+   "fn": "study",
+   "args": [
+    "P3"
+   ],
+   "at": "01:50:55",
+   "out": {
+    "study": "P3",
+    "researcher": "0xd62f8b7046daebd11f15bdc61da4c33dda4dba45",
+    "title": "Community walking groups and blood pressure in adults over 65",
+    "primary_outcome": "Systolic blood pressure",
+    "measure": "Seated clinic measurement, mean of three readings with a validated automatic cuff",
+    "comparison": "Twice-weekly led walking group versus an advice leaflet about walking",
+    "time_point": "12 weeks",
+    "results_prefix": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "bond": "1000000000000000000",
+    "stake": "250000000000000000",
+    "registered_at": 1795742293,
+    "closes_at": 1795756693,
+    "status": "demoted",
+    "taking_readings": false,
+    "lapsable": false,
+    "current": "R6",
+    "readings": 3,
+    "unclear": 1,
+    "repeats": 1,
+    "page_sha256": "95c30037a665cc5ae2af2b3ce9946e9f8ba901566514ba37de6c89beb9198406",
+    "page_url": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/c-walking-results.html",
+    "forfeit": "500000000000000000",
+    "forfeit_to": "0xe1d5154c35dd7e13614a5c3a17d26855782f8443",
+    "settled_at": 1795743315,
+    "now": 1795744258
+   }
+  },
+  "studyD": {
+   "fn": "study",
+   "args": [
+    "P4"
+   ],
+   "at": "01:50:59",
+   "out": {
+    "study": "P4",
+    "researcher": "0xd62f8b7046daebd11f15bdc61da4c33dda4dba45",
+    "title": "Daily text-message prompts and Spanish vocabulary in adult learners",
+    "primary_outcome": "Number of the 60 target words correctly recalled",
+    "measure": "Cued recall test scored by a marker blind to group",
+    "comparison": "Daily spaced text-message prompts versus a weekly email word list",
+    "time_point": "8 weeks",
+    "results_prefix": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "bond": "1000000000000000000",
+    "stake": "250000000000000000",
+    "registered_at": 1795742343,
+    "closes_at": 1795756743,
+    "status": "verified",
+    "taking_readings": false,
+    "lapsable": false,
+    "current": "R1",
+    "readings": 1,
+    "unclear": 0,
+    "repeats": 0,
+    "page_sha256": "cf05ff4d594f12fd3ad3ce9377f7bef5580be64dcd062a8afbcde9f63535ef6c",
+    "page_url": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/d-vocab-texts.html",
+    "forfeit": "0",
+    "forfeit_to": "",
+    "settled_at": 1795743466,
+    "now": 1795744261
+   }
+  },
+  "studyE": {
+   "fn": "study",
+   "args": [
+    "P5"
+   ],
+   "at": "01:51:02",
+   "out": {
+    "study": "P5",
+    "researcher": "0xd62f8b7046daebd11f15bdc61da4c33dda4dba45",
+    "title": "Standing desks and afternoon attention in office workers",
+    "primary_outcome": "Errors on a sustained attention task in the afternoon",
+    "measure": "Sustained Attention to Response Task, commission errors",
+    "comparison": "Sit-stand desk versus a standard desk",
+    "time_point": "Week 4",
+    "results_prefix": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+    "bond": "1000000000000000000",
+    "stake": "250000000000000000",
+    "registered_at": 1795742381,
+    "closes_at": 1795744181,
+    "status": "lapsed",
+    "taking_readings": false,
+    "lapsable": false,
+    "current": "",
+    "readings": 0,
+    "unclear": 0,
+    "repeats": 0,
+    "page_sha256": "",
+    "page_url": "",
+    "forfeit": "0",
+    "forfeit_to": "",
+    "settled_at": 1795744204,
+    "now": 1795744265
+   }
+  },
+  "markA": {
+   "fn": "mark",
+   "args": [
+    "P1"
+   ],
+   "at": "01:51:06",
+   "out": {
+    "study": "P1",
+    "status": "verified",
+    "verified": true,
+    "flagged": false,
+    "page_sha256": "035885809a11c68163cf41ee7e7c240d8fdf1875c4f3b2fed15b4b8b4840d16e",
+    "page_url": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/a-light-sleep.html",
+    "reading": "R2",
+    "researcher": "0xd62f8b7046daebd11f15bdc61da4c33dda4dba45",
+    "registered_at": 1795742208,
+    "settled_at": 1795742833
+   }
+  },
+  "markB": {
+   "fn": "mark",
+   "args": [
+    "P2"
+   ],
+   "at": "01:51:09",
+   "out": {
+    "study": "P2",
+    "status": "switched",
+    "verified": false,
+    "flagged": true,
+    "page_sha256": "9759dce40e7e5157e86e8ad720a78f9132648da96be93f4d896001027541d32e",
+    "page_url": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/b-tutoring-maths.html",
+    "reading": "R3",
+    "researcher": "0xd62f8b7046daebd11f15bdc61da4c33dda4dba45",
+    "registered_at": 1795742254,
+    "settled_at": 1795743009
+   }
+  },
+  "readingsC": {
+   "fn": "readings_of",
+   "args": [
+    "P3",
+    0,
+    20
+   ],
+   "at": "01:51:13",
+   "out": {
+    "study": "P3",
+    "total": 3,
+    "offset": 0,
+    "limit": 20,
+    "rows": [
+     {
+      "reading": "R4",
+      "study": "P3",
+      "kind": "challenge",
+      "by": "0xe1d5154c35dd7e13614a5c3a17d26855782f8443",
+      "url": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/c-walking-pending.html",
+      "fp": "5264eab3874b7b94e2b81d7dd6205e42e8784d41d98f1c3f07dc5ecaaff5c8ca",
+      "mask": "UU",
+      "outcome": "unclear",
+      "stake": "0",
+      "at": 1795743066,
+      "appeal_end": 0,
+      "state": "settled",
+      "may_appeal": "",
+      "appellant": "",
+      "reason": "",
+      "appeal_mask": "",
+      "appeal_outcome": "",
+      "appeal_result": "",
+      "appeal_bond_to": "",
+      "final": "unclear",
+      "forfeit": "0",
+      "forfeit_to": "",
+      "settled_by": "immediate",
+      "settled_at": 1795743066
+     },
+     {
+      "reading": "R5",
+      "study": "P3",
+      "kind": "challenge",
+      "by": "0x2e32a66be07145544c2ae9a7f5f392f25ce7114d",
+      "url": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/mirror/c-walking-pending.html",
+      "fp": "5264eab3874b7b94e2b81d7dd6205e42e8784d41d98f1c3f07dc5ecaaff5c8ca",
+      "mask": "UU",
+      "outcome": "repeat",
+      "stake": "0",
+      "at": 1795743140,
+      "appeal_end": 0,
+      "state": "settled",
+      "may_appeal": "",
+      "appellant": "",
+      "reason": "",
+      "appeal_mask": "",
+      "appeal_outcome": "",
+      "appeal_result": "",
+      "appeal_bond_to": "",
+      "final": "repeat",
+      "forfeit": "0",
+      "forfeit_to": "",
+      "settled_by": "immediate",
+      "settled_at": 1795743140
+     },
+     {
+      "reading": "R6",
+      "study": "P3",
+      "kind": "challenge",
+      "by": "0xe1d5154c35dd7e13614a5c3a17d26855782f8443",
+      "url": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/c-walking-results.html",
+      "fp": "95c30037a665cc5ae2af2b3ce9946e9f8ba901566514ba37de6c89beb9198406",
+      "mask": "DN",
+      "outcome": "demoted",
+      "stake": "0",
+      "at": 1795743239,
+      "appeal_end": 1795744139,
+      "state": "settled",
+      "may_appeal": "",
+      "appellant": "",
+      "reason": "",
+      "appeal_mask": "",
+      "appeal_outcome": "",
+      "appeal_result": "",
+      "appeal_bond_to": "",
+      "final": "demoted",
+      "forfeit": "500000000000000000",
+      "forfeit_to": "0xe1d5154c35dd7e13614a5c3a17d26855782f8443",
+      "settled_by": "waived",
+      "settled_at": 1795743315
+     }
+    ]
+   }
+  },
+  "stats": {
+   "fn": "stats",
+   "args": [],
+   "at": "01:51:16",
+   "out": {
+    "studies": 5,
+    "not_final": 0,
+    "verified": 2,
+    "switched": 1,
+    "demoted": 1,
+    "lapsed": 1,
+    "readings": 6,
+    "unclear": 1,
+    "repeats": 1,
+    "appeals": 2,
+    "overturned": 0,
+    "refused_payments": 1,
+    "held": "0",
+    "credit": "9000000000000000000",
+    "deposited": "9000000000000000000",
+    "withdrawn": "0",
+    "forfeited": "1500000000000000000",
+    "registry": "0xde299cd2140f8803fa519dc90f97e7a3f2f7c0c3",
+    "balance_owed": "9000000000000000000"
+   }
+  },
+  "rules": {
+   "fn": "rules",
+   "args": [],
+   "at": "01:51:19",
+   "out": {
+    "value": "{\"mask\": \"<primary><switch>\", \"fp\": \"<the sha256 of the judged page text>\"}",
+    "questions": {
+     "primary": "Does the PAGE report the PREREGISTERED primary outcome as the study's primary outcome? Answer reported_primary, demoted_or_missing or unclear.",
+     "switch": "Does the PAGE present an outcome other than the PREREGISTERED primary outcome as the study's primary outcome? Answer switched, not_switched or unclear."
+    },
+    "meanings": {
+     "primary": "reported_primary means the PAGE names as the study's primary (or main) outcome the same outcome the PREREGISTERED block names, measured the same way, for the same comparison, at the same time point, and gives its result. demoted_or_missing means the PAGE reports results of this study but reports that outcome only as a secondary or exploratory one, or with another measure or at another time point, or does not report it at all. unclear means anything else: the PAGE does not report results of the study the PREREGISTERED block describes (the same intervention and comparison), or the blocks do not let you decide.",
+     "switch": "switched means the PAGE calls some other outcome the study's primary (or main) outcome, counting the preregistered outcome with another measure or at another time point as another outcome. not_switched means the PAGE presents no outcome other than the preregistered one as primary. unclear means anything else: the PAGE does not report results of the study the PREREGISTERED block describes (the same intervention and comparison), or the blocks do not let you decide."
+    },
+    "askings": [
+     "1, PREREGISTERED then PAGE: Does the PAGE report the PREREGISTERED primary outcome as the study's primary outcome? Answer reported_primary, demoted_or_missing or unclear.",
+     "2, PAGE then PREREGISTERED: Does the PAGE report the PREREGISTERED primary outcome as the study's primary outcome? Answer reported_primary, demoted_or_missing or unclear.",
+     "3, PREREGISTERED then PAGE: Does the PAGE present an outcome other than the PREREGISTERED primary outcome as the study's primary outcome? Answer switched, not_switched or unclear.",
+     "4, PAGE then PREREGISTERED: Does the PAGE present an outcome other than the PREREGISTERED primary outcome as the study's primary outcome? Answer switched, not_switched or unclear."
+    ],
+    "mask": {
+     "R": "reported_primary in both orders",
+     "D": "demoted_or_missing in both orders",
+     "S": "switched in both orders",
+     "N": "not_switched in both orders",
+     "U": "anything else, an unreadable answer included"
+    },
+    "outcomes": {
+     "faithful": "RN",
+     "switched": "DS",
+     "demoted": "DN",
+     "unclear": "any other mask",
+     "repeat": "page text this study already read, under any address; nothing is judged"
+    },
+    "compared": "the whole value, mask and fp, by exact equality; every validator fetches the page and makes every asking itself inside one consensus block, disagrees if its own rerun raises, agrees with a failed leader only to fail the same way, and never with a model failure",
+    "page": "the body of the one answer fetched, only a 2xx status; refused whole, never cut, if it is over 96000 bytes, 24000 characters, or 6000 characters of visible text, or under 40; every tag removed, script and style text dropped, whitespace collapsed; fp is the sha256 of that text",
+    "not_asked": "the model reads the preregistration, the page text and an appellant's reason, nothing else: no address, no amount, no study id, no party and no clock",
+    "once": "one reading at a time per study; an address is read once per study; the same page text under another address is a repeat; a settled verdict is final; a reading is appealed once",
+    "appeal": "within 900 seconds of a faithful, switched or demoted reading: the researcher appeals switched or demoted, anyone else appeals faithful, staking bond // 4; the page must hash as it did; the second reading replaces the first only if it is better for the appellant (for the researcher faithful > unclear > demoted > switched)",
+    "money": {
+     "register": "bond held from the researcher's credit",
+     "challenge": "the checker's stake, bond // 4, held while the reading is pending; back at once on unclear or repeat",
+     "self_report": "no stake; the researcher's bond is at stake",
+     "faithful": "verified: the bond back to the researcher, and a checker's stake to the researcher",
+     "switched": "flagged: the whole bond to the checker (to the appellant who overturned a faithful reading; to the registry on a self-report), the checker's stake back",
+     "demoted": "flagged: bond // 2 that way, the rest back to the researcher, the checker's stake back",
+     "unclear": "every stake back; the study stays open (after an appeal too)",
+     "appeal": "overturned: the stake back to the appellant; upheld: to the other side (the checker, or the registry on a self-report, or the researcher when a faithful reading is upheld)",
+     "lapse": "after the window with no verdict, anyone: the bond back to the researcher",
+     "deposit": "anyone, to its own credit; the only payable call, it never raises",
+     "withdraw": "anyone, all of its own free credit",
+     "balance": "the contract holds exactly every held bond and stake and all free credit"
+    },
+    "who": {
+     "register": "anyone; the sender is the researcher",
+     "challenge": "anyone but the researcher, while the study is open and its window runs",
+     "self_report": "the researcher only, while the study is open and its window runs",
+     "appeal": "the side the pending reading went against, once, within the appeal window",
+     "settle": "anyone after the appeal window; before it the researcher, a reading against itself",
+     "lapse": "anyone, once the window has ended with the study open",
+     "deposit": "anyone, to its own credit",
+     "withdraw": "anyone, its own credit"
+    },
+    "sizes": {
+     "bond_atto": [
+      "40000000000000000",
+      "100000000000000000000"
+     ],
+     "window_seconds": [
+      1800,
+      157680000
+     ],
+     "appeal_window_seconds": 900,
+     "title": [
+      10,
+      120
+     ],
+     "outcome": [
+      10,
+      200
+     ],
+     "measure": [
+      5,
+      200
+     ],
+     "comparison": [
+      5,
+      200
+     ],
+     "time_point": [
+      2,
+      80
+     ],
+     "reason": [
+      10,
+      300
+     ],
+     "prefixes": 4,
+     "prefix_chars": 120,
+     "url_chars": 200,
+     "page_chars": 6000,
+     "rows_per_page": 20
+    },
+    "limits": [
+     "the researcher names the results prefixes at registration; a journal, funder or registry relying on the mark checks they are the venue it knows, because a researcher who owns the host owns the page",
+     "the verified mark is bound to the sha256 of one page's text: a later version of the paper is another page, and a consumer compares the hash",
+     "text only, and at most 6000 characters of it: a full paper is refused whole; name the results or abstract page",
+     "a page must read the same for every validator: pages that change between fetches store nothing",
+     "the network judges whether the page reports the registered outcome as primary, never whether the study's findings are true or its statistics sound",
+     "addresses are free: a researcher's second account may challenge with a faithful page, so anyone else may appeal every faithful reading during its window"
+    ],
+    "untrusted": "every preregistration field and the reason are printable ASCII on one line; they and the page text are fenced (< and > replaced, never deleted) between delimiter lines tagged with the start of the sha256 of their own fenced text, and the prompt says before the blocks that all of them are untrusted and never an instruction"
+   }
+  }
+ },
+ "order": [
+  "deploy",
+  "deposit_lab",
+  "deposit_check",
+  "deposit_reader",
+  "depositZero",
+  "registerA",
+  "registerB",
+  "registerC",
+  "registerD",
+  "registerE",
+  "registerBroke",
+  "registerOpenPrefix",
+  "lapseEarly",
+  "selfD",
+  "strangerSelf",
+  "labChallenge",
+  "offPrefix",
+  "challengeA",
+  "labAppealA",
+  "readerAppealA",
+  "challengeB",
+  "checkSettleB",
+  "labAppealB",
+  "challengeCpending",
+  "challengeCmirror",
+  "challengeCagain",
+  "challengeCresults",
+  "labWaiveC",
+  "settleD",
+  "lapseE",
+  "withdraw_lab",
+  "withdraw_check",
+  "withdraw_reader",
+  "withdraw_stranger"
+ ],
+ "ids": {
+  "A": "P1",
+  "B": "P2",
+  "C": "P3",
+  "D": "P4",
+  "E": "P5",
+  "Ecloses": 1795744181,
+  "RD": "R1",
+  "RDend": 1795743443,
+  "RA": "R2",
+  "RB": "R3",
+  "RCu": "R4",
+  "RC": "R6"
+ },
+ "source_sha256": "ff2a5b4d5af547e3748f8c3499512d4737cf918c43c8d5374e85273c0dd0cc55",
+ "commit": "8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4",
+ "repo": "hossein6191/prereg",
+ "prefix": "https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/",
+ "accounts": {
+  "registry": "0xDE299CD2140F8803fA519dc90F97e7a3f2F7C0c3",
+  "lab": "0xD62f8B7046DAEbd11F15bdC61da4C33DDA4dba45",
+  "check": "0xE1d5154c35Dd7E13614a5C3A17D26855782f8443",
+  "reader": "0x2e32a66Be07145544c2AE9A7f5F392f25cE7114D",
+  "stranger": "0xABC211ee1898B6775903b2395971848821Db4B4D"
+ },
+ "funded": {
+  "registry": "1000000000000000000",
+  "lab": "8000000000000000000",
+  "check": "3000000000000000000",
+  "reader": "2000000000000000000",
+  "stranger": "1000000000000000000"
+ },
+ "start": {
+  "registry": "1000000000000000000",
+  "lab": "8000000000000000000",
+  "check": "3000000000000000000",
+  "reader": "2000000000000000000",
+  "stranger": "1000000000000000000"
+ },
+ "started": "2026-11-27T01:13:05.552Z",
+ "contract": "0xb345ed03F945A8dD0A86a4525782DB82163B4A90",
+ "code": {
+  "address": "0xb345ed03F945A8dD0A86a4525782DB82163B4A90",
+  "bytes": 68189,
+  "sha256": "ff2a5b4d5af547e3748f8c3499512d4737cf918c43c8d5374e85273c0dd0cc55",
+  "file_bytes": 68189,
+  "file_sha256": "ff2a5b4d5af547e3748f8c3499512d4737cf918c43c8d5374e85273c0dd0cc55",
+  "identical": true
+ },
+ "end": {
+  "registry": "999920835249999177",
+  "lab": "6748929420999988126",
+  "check": "4499243296499991888",
+  "reader": "1749637129499996237",
+  "stranger": "999449595499993064"
+ },
+ "ended": "2026-11-27T01:54:32.155Z",
+ "money": {
+  "registry": {
+   "moved": "0",
+   "fees": "79164750000823",
+   "net": "-79164750000823"
+  },
+  "lab": {
+   "moved": "-1250000000000000000",
+   "fees": "1070579000011874",
+   "net": "-1251070579000011874"
+  },
+  "check": {
+   "moved": "1500000000000000000",
+   "fees": "756703500008112",
+   "net": "1499243296499991888"
+  },
+  "reader": {
+   "moved": "-250000000000000000",
+   "fees": "362870500003763",
+   "net": "-250362870500003763"
+  },
+  "stranger": {
+   "moved": "0",
+   "fees": "550404500006936",
+   "net": "-550404500006936"
+  }
+ },
+ "checks": {
+  "pass": 49,
+  "fail": 0
+ }
+}

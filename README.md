@@ -156,7 +156,7 @@ Every study, venue and number in them is invented.
 | `tests/MUTATIONS.md` | 120 defences removed one by one, and the test that caught each |
 | `tools/mutate.py` | generates that table; refuses to write it if any mutant survives |
 | `tests/on_chain/smoke.mjs` | the run on Studio with genlayer-js 2.0.0 and fees |
-| `tests/on_chain/smoke-run.log` | the log of that run |
+| `tests/on_chain/smoke-run.log`, `smoke-run.json` | the log and the record of that run |
 | `CONTRACTS.md`, `DECISIONS.md` | the one-page summary and the reasons |
 
 ## Running it
@@ -182,4 +182,71 @@ carries the fee distribution and deposit quoted by `estimateTransactionFees`.
 
 ## Evidence
 
-Pending: the on-chain run is recorded here once it has finished.
+One run of `tests/on_chain/smoke.mjs` on Studio (chain 61999, Studio v0.123, GenVM v0.4) on 27 November 2026,
+from 01:13 to 01:54 UTC. It used five throwaway accounts and genlayer-js 2.0.0, and every transaction carried the
+fees quoted by `estimateTransactionFees`. The pages were read from this repository at commit
+`8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4`.
+
+**Register:** [`0xb345ed03F945A8dD0A86a4525782DB82163B4A90`](https://explorer-studio.genlayer.com/address/0xb345ed03F945A8dD0A86a4525782DB82163B4A90).
+Its code, read back with `gen_getContractCode`, is byte for byte `contracts/prereg.py` (68,189 bytes,
+sha256 `ff2a5b4d5af547e3748f8c3499512d4737cf918c43c8d5374e85273c0dd0cc55`).
+
+**49 checks passed, 0 failed.** There were 34 transactions in 34 steps, none sent twice. Every one was
+FINALIZED. Every refusal ended FINISHED_WITH_ERROR with its reason, and everything else FINISHED_WITH_RETURN.
+After the deploy, the run was moved to a process that outlives the terminal and continued from its saved state
+(`RESUME=1`). Nothing was sent again. The log is `tests/on_chain/smoke-run.log`. The record (every step,
+receipt, view and balance, no keys) is `tests/on_chain/smoke-run.json`.
+
+| who | call | tx | votes (agree/disagree/idle) | result |
+|---|---|---|---|---|
+| REGISTRY | deploy `prereg.py` | [0x761c0ba5…](https://explorer-studio.genlayer.com/tx/0x761c0ba56fc0d3c5d1cae8cb61b7783a8774ff4eb289d1a0096d12291d3209d1) | 3/0/2 | deployed; code byte for byte the repository file |
+| LAB | `deposit` | [0x1059850a…](https://explorer-studio.genlayer.com/tx/0x1059850a8b72471ccce6a83405f44d396842be21dc22dc67694b0fc7e2da4137) | 3/0/2 | credit 6 |
+| CHECK | `deposit` | [0xb0d13d8a…](https://explorer-studio.genlayer.com/tx/0xb0d13d8a818de08990d0670c15036fc5d6251b9e8c0403d6c526815994fb6274) | 4/0/1 | credit 2 |
+| READER | `deposit` | [0x02716441…](https://explorer-studio.genlayer.com/tx/0x0271644113b6c8512896aab5af75d768d50b04470642684ffc5245503b380bb2) | 5/0/0 | credit 1 |
+| STRANGER | `deposit` | [0x388ffea9…](https://explorer-studio.genlayer.com/tx/0x388ffea910197c7387980053ab04774e8f84f22dcffb6143278fac221751a2a1) | 4/0/1 | refused with `ok: false`, no raise |
+| LAB | `register` | [0xa8e26acc…](https://explorer-studio.genlayer.com/tx/0xa8e26acc2d0c74814ccb6f364351ed7c37464c58beb6dbf1843a4b51045c008a) | 4/0/1 | P1, bond 1, stake 0.25 |
+| LAB | `register` | [0xce2428ce…](https://explorer-studio.genlayer.com/tx/0xce2428ce5f53579664f77c4d0de2e050860eabe6afde9e215c7e9bf39d09e127) | 3/0/2 | P2 |
+| LAB | `register` | [0xa2bbe98a…](https://explorer-studio.genlayer.com/tx/0xa2bbe98ad40e3e7399f0169f28126a7c8481cecdead55d570b62082aa9f3cc83) | 4/0/1 | P3 |
+| LAB | `register` | [0x10c7c509…](https://explorer-studio.genlayer.com/tx/0x10c7c5097f2c87c0fb9d2bcd5b61473aae2a275d2efd931ed971ef2913c31454) | 4/0/1 | P4 |
+| LAB | `register` | [0xa94a6be7…](https://explorer-studio.genlayer.com/tx/0xa94a6be74859962c5aad6964558fca32a0e3a80a2fe192cdf9b56297befe5c80) | 4/0/1 | P5, 30-minute window |
+| STRANGER | `register` | [0xaaf852c0…](https://explorer-studio.genlayer.com/tx/0xaaf852c056e38f4934eea38dc4cd296c094e937a69ba6643d85da1135217f73e) | 3/0/2 | refused: deposit() first |
+| LAB | `register` | [0xe2c916c5…](https://explorer-studio.genlayer.com/tx/0xe2c916c5532b37941fe7ef966deb07fbe6d55412f7254820943f1f8f041b9fe8) | 3/0/2 | refused: `https://` alone |
+| STRANGER | `lapse` P5 | [0xc494e393…](https://explorer-studio.genlayer.com/tx/0xc494e39360ba6fc8a00c86ea220da5ae0eebfb7d34682feeec2e40ede98bd9c7) | 4/0/1 | refused: the window runs |
+| LAB | `self_report` P4, d-vocab-texts.html | [0x7083bf7c…](https://explorer-studio.genlayer.com/tx/0x7083bf7c117ddf41fd2a23f9aac300cc1620c9346f874d88e9ad0cfe6e090cad) | 3/0/2 | **faithful** `RN`, pending, no stake |
+| STRANGER | `self_report` P1, a-light-sleep.html | [0xe7e021c4…](https://explorer-studio.genlayer.com/tx/0xe7e021c42dff06216317a03af60c9edd76667d3654eaa6faaf5977b065ec47e5) | 4/0/1 | refused: only the researcher self-reports |
+| LAB | `challenge` P1, a-light-sleep.html | [0xf1e4e6c7…](https://explorer-studio.genlayer.com/tx/0xf1e4e6c7cba4cee4cf4a6a850954cb55ebad56392c00e35d0231f28fa120608f) | 3/0/2 | refused: the researcher may not challenge |
+| CHECK | `challenge` P1,  | [0x57dc1399…](https://explorer-studio.genlayer.com/tx/0x57dc1399f5e8dd1e7069efc47e9d8e6a02bd3bb0862e1ff126829e5c338e127a) | 4/0/1 | refused: outside the results prefix |
+| CHECK | `challenge` P1, a-light-sleep.html | [0x0d4c78bb…](https://explorer-studio.genlayer.com/tx/0x0d4c78bb867c1c60bd15c1236c389bdaa0fa319544dedb518e29e2ec288e1821) | 3/0/2 | **faithful** `RN`, pending, 0.25 held |
+| LAB | `appeal` R2, … | [0xeccc5078…](https://explorer-studio.genlayer.com/tx/0xeccc50783101b26d1fd4d02126cd727ba3b6a877af161298dec384d31072eeee) | 3/0/2 | refused: a faithful reading is appealed by someone else |
+| READER | `appeal` R2, … | [0xe1d4c16a…](https://explorer-studio.genlayer.com/tx/0xe1d4c16aa5b9293889c568e828ba5226656f16961f33ca411943f7604280f071) | 3/0/2 | appeal **upheld** `RN`: 0.25 to LAB, P1 **verified** |
+| CHECK | `challenge` P2, b-tutoring-maths.html | [0x15fe9ce0…](https://explorer-studio.genlayer.com/tx/0x15fe9ce0fc142bc155036bc6cff8b425a99d9ceddc384d4b34806501fd1b6547) | 3/0/2 | **switched** `DS` |
+| CHECK | `settle` R3 | [0x8cf07fb5…](https://explorer-studio.genlayer.com/tx/0x8cf07fb5a726493dd40d949b7ec1827b94da7101a2da282aaa5a4325446d542e) | 3/0/2 | refused: only the researcher may settle early |
+| LAB | `appeal` R3, … | [0x6400320b…](https://explorer-studio.genlayer.com/tx/0x6400320b708d355f957b5bb310ebcdb447a40e358dfbf3e762484a45016147b8) | 3/1/1 | appeal **upheld** `DS`: 0.25 to CHECK, P2 **flagged**, 1 GEN bond to CHECK |
+| CHECK | `challenge` P3, c-walking-pending.html | [0x6d184a31…](https://explorer-studio.genlayer.com/tx/0x6d184a31a097833b8e9251a5852a1cc5b54934aa3db88c3343a2a72d4b2411b1) | 3/2/0 | **unclear** `UU`, stake back, P3 open |
+| READER | `challenge` P3, mirror/c-walking-pending.html | [0x557e81a4…](https://explorer-studio.genlayer.com/tx/0x557e81a4a18d728320b0522f868e96404a1c4dea5320ebc2c7def58a56abd675) | 3/1/1 | **repeat** of R4, stake back |
+| CHECK | `challenge` P3, c-walking-pending.html | [0x0b1429b0…](https://explorer-studio.genlayer.com/tx/0x0b1429b0d862ac75910a78455e69613a2763ed9d7bc61d745eb95e056fb78800) | 4/0/1 | refused: read once per study |
+| CHECK | `challenge` P3, c-walking-results.html | [0x692d975a…](https://explorer-studio.genlayer.com/tx/0x692d975ab47847cf57ce9aeedc299eb9125c56db4c0a0d781be5c1ca112f1334) | 3/0/2 | **demoted** `DN` |
+| LAB | `settle` R6 | [0xe0a5ed55…](https://explorer-studio.genlayer.com/tx/0xe0a5ed55e6db5505edc4a183f772eefc2588bcf6261ba9620e92bf06f9c6305e) | 3/0/2 | waived: P3 **flagged**, 0.5 to CHECK, 0.5 back |
+| STRANGER | `settle` R1 | [0x01291b0f…](https://explorer-studio.genlayer.com/tx/0x01291b0ffea0ec8358be9c24ea7cdd609596384085eb64b8ab4d6102ece63708) | 4/0/1 | after the window: P4 **verified** |
+| STRANGER | `lapse` P5 | [0x10cd55e7…](https://explorer-studio.genlayer.com/tx/0x10cd55e773f84693b80f65296c4a338b3a2afcaca48fe6dfdaab681afa7023d8) | 3/0/2 | P5 **lapsed**, 1 GEN back to LAB |
+| LAB | `withdraw` | [0x312e68f9…](https://explorer-studio.genlayer.com/tx/0x312e68f96d5e6449ba5f5bb863cf1199ccf99b23dc6c2ea265b696dcb82622c2) | 4/0/1 | 4.75 GEN |
+| CHECK | `withdraw` | [0xa9e5891e…](https://explorer-studio.genlayer.com/tx/0xa9e5891e3e5e1cc3cd46c89b522c35afca3f274c62bca29dd6a81eb5d98543d7) | 3/0/2 | 3.5 GEN |
+| READER | `withdraw` | [0x98909267…](https://explorer-studio.genlayer.com/tx/0x98909267b58a3d3f5f9beb6d5a99570ae8ad44f62ea30ffc9a829ef7afa8b83b) | 3/0/2 | 0.75 GEN |
+| STRANGER | `withdraw` | [0xe4d79166…](https://explorer-studio.genlayer.com/tx/0xe4d79166b1ff14fa86b4ac595d354880b04caf808d9d43859e5f69321e4299ab) | 4/0/1 | refused: no credit |
+
+Read back afterwards:
+- P1 and P4 are verified. P2 is switched and P3 demoted, both flagged. P5 lapsed.
+- `mark(P1)` gives sha256 `035885809a11…d16e` of the paper's text, and `mark(P2)` gives `9759dce40e7e…d32e`.
+- `readings_of(P3)` lists unclear, repeat, demoted.
+
+Before the withdrawals the contract held exactly what it owed (9 GEN, nothing held). Afterwards it held nothing.
+
+**The money table**, fees aside. Each account's balance moved by exactly this, less the fees its own transactions
+were charged:
+
+| account | moved |
+|---|---|
+| LAB | -1.25 GEN (P2's bond 1, half of P3's bond 0.5 and its lost appeal 0.25, less CHECK's and READER's stakes on P1, 0.5) |
+| CHECK | +1.5 GEN (P2's bond 1 and half of P3's 0.5; its P1 stake 0.25 lost, LAB's appeal stake 0.25 won) |
+| READER | -0.25 GEN (its upheld-against appeal on P1) |
+| REGISTRY, STRANGER | 0 |

@@ -1,0 +1,125 @@
+[01:13:05] REGISTRY 0xDE299CD2140F8803fA519dc90F97e7a3f2F7C0c3  REGISTRY, who deploys the register and would receive a self-reported breach's forfeit
+           LAB      0xD62f8B7046DAEbd11F15bdC61da4C33DDA4dba45  LAB, the researcher who preregisters every study
+           CHECK    0xE1d5154c35Dd7E13614a5C3A17D26855782f8443  CHECK, a checker who challenges with the published pages
+           READER   0x2e32a66Be07145544c2AE9A7f5F392f25cE7114D  READER, a second checker, who appeals a faithful reading
+           STRANGER 0xABC211ee1898B6775903b2395971848821Db4B4D  STRANGER, who has no part in any study
+           results prefix https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/
+PASS  the network charges fees (Studio v0.123), and quotes a deposit for every transaction  - fee deposit quoted 0.10000000000001036 GEN
+
+[01:13:05] ---- A: deploy, credit, five preregistrations
+      [01:13:55] REGISTRY deploy prereg.py  0x761c0ba56fc0d3c5d1cae8cb61b7783a8774ff4eb289d1a0096d12291d3209d1  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  0xb345ed03F945A8dD0A86a4525782DB82163B4A90
+PASS  REGISTRY deploys prereg.py, with fees: FINALIZED and FINISHED_WITH_RETURN  - 0x761c0ba56fc0d3c5d1cae8cb61b7783a8774ff4eb289d1a0096d12291d3209d1  3 agree, 0 disagree, 2 idle  0xb345ed03F945A8dD0A86a4525782DB82163B4A90
+      [01:14:33] LAB deposit() +6 GEN  0x1059850a8b72471ccce6a83405f44d396842be21dc22dc67694b0fc7e2da4137  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078630250000823
+PASS  LAB deposits 6 GEN of credit  - 3 agree, 0 disagree, 2 idle  fee 0.000078630250000823
+[01:14:44] REGISTRY 0xDE299CD2140F8803fA519dc90F97e7a3f2F7C0c3  REGISTRY, who deploys the register and would receive a self-reported breach's forfeit
+           LAB      0xD62f8B7046DAEbd11F15bdC61da4C33DDA4dba45  LAB, the researcher who preregisters every study
+           CHECK    0xE1d5154c35Dd7E13614a5C3A17D26855782f8443  CHECK, a checker who challenges with the published pages
+           READER   0x2e32a66Be07145544c2AE9A7f5F392f25cE7114D  READER, a second checker, who appeals a faithful reading
+           STRANGER 0xABC211ee1898B6775903b2395971848821Db4B4D  STRANGER, who has no part in any study
+           results prefix https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/
+PASS  the network charges fees (Studio v0.123), and quotes a deposit for every transaction  - fee deposit quoted 0.10000000000001036 GEN
+
+[01:14:45] ---- A: deploy, credit, five preregistrations
+PASS  REGISTRY deploys prereg.py, with fees: FINALIZED and FINISHED_WITH_RETURN  - 0x761c0ba56fc0d3c5d1cae8cb61b7783a8774ff4eb289d1a0096d12291d3209d1  3 agree, 0 disagree, 2 idle  0xb345ed03F945A8dD0A86a4525782DB82163B4A90
+PASS  LAB deposits 6 GEN of credit  - 3 agree, 0 disagree, 2 idle  fee 0.000078630250000823
+      [01:15:15] CHECK deposit() +2 GEN  0xb0d13d8a818de08990d0670c15036fc5d6251b9e8c0403d6c526815994fb6274  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078630000001058
+PASS  CHECK deposits 2 GEN of credit  - 4 agree, 0 disagree, 1 idle  fee 0.000078630000001058
+      [01:15:55] READER deposit() +1 GEN  0x0271644113b6c8512896aab5af75d768d50b04470642684ffc5245503b380bb2  FINALIZED FINISHED_WITH_RETURN  5 agree, 0 disagree, 0 idle  fee 0.000078630500001294
+PASS  READER deposits 1 GEN of credit  - 5 agree, 0 disagree, 0 idle  fee 0.000078630500001294
+      [01:16:46] STRANGER deposit()  0x388ffea910197c7387980053ab04774e8f84f22dcffb6143278fac221751a2a1  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078628250001058
+PASS  STRANGER deposits nothing: refused with ok false, the payable call does not raise  - 4 agree, 0 disagree, 1 idle  {"ok": false, "reason": "send the credit to add with the call", "returned": "0"}
+      [01:17:32] LAB register(leep onset in night-shift nurses, st day-sleep after a night shift, s from lights-out to sleep onset, d versus a dim red-light control, Week 6, 1f4a2471f5d0f5b874dbbc4/studies/, 1000000000000000000, 14400)  0xa8e26acc2d0c74814ccb6f364351ed7c37464c58beb6dbf1843a4b51045c008a  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078637500001058
+PASS  LAB preregisters P1 "Morning bright light and sleep onset in night-shift nurses": primary outcome "Sleep onset latency in the first day-sleep after a night shift", bond 1 GEN, stake 0.25  - 4 agree, 0 disagree, 1 idle  {"ok": true, "study": "P1", "bond": "1000000000000000000", "stake": "250000000000000000", "registered_at": 1795742208, "closes_at": 17957566
+      [01:18:11] LAB register(nd Year 8 mathematics attainment, ar standardised mathematics test, ld Year 8 Mathematics Assessment,  versus usual classroom teaching, 9 months after randomisation, 1f4a2471f5d0f5b874dbbc4/studies/, 1000000000000000000, 14400)  0xce2428ce5f53579664f77c4d0de2e050860eabe6afde9e215c7e9bf39d09e127  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078637250000823
+PASS  LAB preregisters P2 "Cross-age peer tutoring and Year 8 mathematics attainment": primary outcome "Score on the end-of-year standardised mathematics test", bond 1 GEN, stake 0.25  - 3 agree, 0 disagree, 2 idle  {"ok": true, "study": "P2", "bond": "1000000000000000000", "stake": "250000000000000000", "registered_at": 1795742254, "closes_at": 17957566
+      [01:19:01] LAB register(blood pressure in adults over 65, Systolic blood pressure,  with a validated automatic cuff,  an advice leaflet about walking, 12 weeks, 1f4a2471f5d0f5b874dbbc4/studies/, 1000000000000000000, 14400)  0xa2bbe98ad40e3e7399f0169f28126a7c8481cecdead55d570b62082aa9f3cc83  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078637750001058
+PASS  LAB preregisters P3 "Community walking groups and blood pressure in adults over 65": primary outcome "Systolic blood pressure", bond 1 GEN, stake 0.25  - 4 agree, 0 disagree, 1 idle  {"ok": true, "study": "P3", "bond": "1000000000000000000", "stake": "250000000000000000", "registered_at": 1795742293, "closes_at": 17957566
+      [01:19:39] LAB register(ish vocabulary in adult learners,  target words correctly recalled, cored by a marker blind to group,  versus a weekly email word list, 8 weeks, 1f4a2471f5d0f5b874dbbc4/studies/, 1000000000000000000, 14400)  0x10c7c5097f2c87c0fb9d2bcd5b61473aae2a275d2efd931ed971ef2913c31454  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078638000001058
+PASS  LAB preregisters P4 "Daily text-message prompts and Spanish vocabulary in adult learners": primary outcome "Number of the 60 target words correctly recalled", bond 1 GEN, stake 0.25  - 4 agree, 0 disagree, 1 idle  {"ok": true, "study": "P4", "bond": "1000000000000000000", "stake": "250000000000000000", "registered_at": 1795742343, "closes_at": 17957567
+      [01:20:21] LAB register(noon attention in office workers,  attention task in the afternoon, Response Task, commission errors, tand desk versus a standard desk, Week 4, 1f4a2471f5d0f5b874dbbc4/studies/, 1000000000000000000, 1800)  0xa94a6be74859962c5aad6964558fca32a0e3a80a2fe192cdf9b56297befe5c80  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078638250001058
+PASS  LAB preregisters P5 "Standing desks and afternoon attention in office workers": primary outcome "Errors on a sustained attention task in the afternoon", bond 1 GEN, stake 0.25  - 4 agree, 0 disagree, 1 idle  {"ok": true, "study": "P5", "bond": "1000000000000000000", "stake": "250000000000000000", "registered_at": 1795742381, "closes_at": 17957441
+      [01:21:03] STRANGER register(leep onset in night-shift nurses, st day-sleep after a night shift, s from lights-out to sleep onset, d versus a dim red-light control, Week 6, 1f4a2471f5d0f5b874dbbc4/studies/, 1000000000000000000, 14400)  0xaaf852c056e38f4934eea38dc4cd296c094e937a69ba6643d85da1135217f73e  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 0.000078628000000823
+PASS  STRANGER preregisters with no credit: refused  - 3 agree, 0 disagree, 2 idle  [EXPECTED] a preregistration holds a bond of 1000000000000000000 atto of credit and this address holds 0; deposit() firs
+      [01:21:43] LAB register(leep onset in night-shift nurses, st day-sleep after a night shift, s from lights-out to sleep onset, d versus a dim red-light control, Week 6, https://, 1000000000000000000, 14400)  0xe2c916c5532b37941fe7ef966deb07fbe6d55412f7254820943f1f8f041b9fe8  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 0.000078628000000823
+PASS  LAB preregisters with the results prefix https:// alone: refused, a prefix names the venue's host  - 3 agree, 0 disagree, 2 idle  [EXPECTED] a results prefix names the lowercase host the results will be published on, such as journal.example, and ends
+      [01:22:21] STRANGER lapse(P5)  0xc494e39360ba6fc8a00c86ea220da5ae0eebfb7d34682feeec2e40ede98bd9c7  FINALIZED FINISHED_WITH_ERROR  4 agree, 0 disagree, 1 idle  fee 0.000078628000001058
+PASS  STRANGER lapses P5 before its window ends: refused  - 4 agree, 0 disagree, 1 idle  [EXPECTED] the window of P5 runs until 1795744181, 1677 seconds from now
+
+[01:22:21] ---- B: a self-report, and three refusals before any fetch
+      [01:23:19] LAB self_report(P4, dbbc4/studies/d-vocab-texts.html)  0x7083bf7c117ddf41fd2a23f9aac300cc1620c9346f874d88e9ad0cfe6e090cad  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078968250000823
+PASS  LAB self-reports P4's results page: faithful (RN), pending for its appeal window, no stake  - 3 agree, 0 disagree, 2 idle  {"reading":"R1","mask":"RN","fp":"cf05ff4d594f12fd3ad3ce9377f7bef5580be64dcd062a8afbcde9f63535ef6c"}
+      [01:24:00] STRANGER self_report(P1, dbbc4/studies/a-light-sleep.html)  0xe7e021c42dff06216317a03af60c9edd76667d3654eaa6faaf5977b065ec47e5  FINALIZED FINISHED_WITH_ERROR  4 agree, 0 disagree, 1 idle  fee 0.000078628000001058
+PASS  STRANGER self-reports P1: refused, only the researcher may  - 4 agree, 0 disagree, 1 idle  [EXPECTED] only the researcher of P1 may self-report its results; anyone else may challenge()
+      [01:24:37] LAB challenge(P1, dbbc4/studies/a-light-sleep.html)  0xf1e4e6c7cba4cee4cf4a6a850954cb55ebad56392c00e35d0231f28fa120608f  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 0.000078628000000823
+PASS  LAB challenges its own P1: refused  - 3 agree, 0 disagree, 2 idle  [EXPECTED] the researcher of P1 may not challenge its own study; self_report() reads its page with the bond at stake
+      [01:25:20] CHECK challenge(P1, ournal.example/sleep-nurses.html)  0x57dc1399f5e8dd1e7069efc47e9d8e6a02bd3bb0862e1ff126829e5c338e127a  FINALIZED FINISHED_WITH_ERROR  4 agree, 0 disagree, 1 idle  fee 0.000078628000001058
+PASS  CHECK names a page outside P1's results prefix: refused  - 4 agree, 0 disagree, 1 idle  [EXPECTED] the results of P1 are pages under https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2
+
+[01:25:20] ---- C: challenges, appeals, every outcome
+      [01:26:27] CHECK challenge(P1, dbbc4/studies/a-light-sleep.html)  0x0d4c78bb867c1c60bd15c1236c389bdaa0fa319544dedb518e29e2ec288e1821  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078970750000823
+PASS  CHECK challenges P1 with its paper: faithful (RN), pending, 0.25 GEN stake held  - 3 agree, 0 disagree, 2 idle  {"reading":"R2","mask":"RN","fp":"035885809a11c68163cf41ee7e7c240d8fdf1875c4f3b2fed15b4b8b4840d16e"}
+      [01:27:11] LAB appeal(R2, e with this reading of the paper)  0xeccc50783101b26d1fd4d02126cd727ba3b6a877af161298dec384d31072eeee  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 0.000078628000000823
+PASS  LAB may not appeal R2, a reading that went for it  - 3 agree, 0 disagree, 2 idle  [EXPECTED] R2 went for the researcher; only someone else may appeal a faithful reading
+      [01:28:30] READER appeal(R2, olinska scale as its main result)  0xe1d4c16aa5b9293889c568e828ba5226656f16961f33ca411943f7604280f071  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078965000000823
+PASS  READER appeals R2: upheld, READER's 0.25 GEN to LAB, P1 verified as preregistered  - 3 agree, 0 disagree, 2 idle  {"mask":"RN","result":"upheld","status":"verified"}
+      [01:29:24] CHECK challenge(P2, c4/studies/b-tutoring-maths.html)  0x15fe9ce0fc142bc155036bc6cff8b425a99d9ceddc384d4b34806501fd1b6547  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078971000000823
+PASS  CHECK challenges P2: switched (DS), the confidence scale named primary in place of the test score  - 3 agree, 0 disagree, 2 idle  {"reading":"R3","mask":"DS","fp":"9759dce40e7e5157e86e8ad720a78f9132648da96be93f4d896001027541d32e"}
+      [01:30:07] CHECK settle(R3)  0x8cf07fb5a726493dd40d949b7ec1827b94da7101a2da282aaa5a4325446d542e  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 0.000078628000000823
+PASS  CHECK settles R3 inside its appeal window: refused, only the researcher may waive  - 3 agree, 0 disagree, 2 idle  [EXPECTED] R3 may be appealed by the researcher for another 846 seconds; until then only the researcher may settle it, w
+      [01:31:04] LAB appeal(R3,  aim of the trial from the start)  0x6400320b708d355f957b5bb310ebcdb447a40e358dfbf3e762484a45016147b8  FINALIZED FINISHED_WITH_RETURN  3 agree, 1 disagree, 1 idle  fee 0.000078966250000823
+PASS  LAB appeals R3: upheld, LAB's 0.25 GEN to CHECK, P2 flagged, the 1 GEN bond to CHECK  - 3 agree, 1 disagree, 1 idle  {"mask":"DS","result":"upheld","forfeit":"1000000000000000000"}
+      [01:32:18] CHECK challenge(P3, 4/studies/c-walking-pending.html)  0x6d184a31a097833b8e9251a5852a1cc5b54934aa3db88c3343a2a72d4b2411b1  FINALIZED FINISHED_WITH_RETURN  3 agree, 2 disagree, 0 idle  fee 0.000078970500000823
+PASS  CHECK challenges P3 with the register's "no results yet" page: unclear (UU), the stake back at once, P3 still open  - 3 agree, 2 disagree, 0 idle  {"reading":"R4","mask":"UU"}
+      [01:33:16] READER challenge(P3, es/mirror/c-walking-pending.html)  0x557e81a4a18d728320b0522f868e96404a1c4dea5320ebc2c7def58a56abd675  FINALIZED FINISHED_WITH_RETURN  3 agree, 1 disagree, 1 idle  fee 0.000078969500000823
+PASS  READER names the same page under another address: repeat of R4, nothing judged anew, the stake back  - 3 agree, 1 disagree, 1 idle  {"reading":"R5","copy_of":"R4"}
+      [01:33:57] CHECK challenge(P3, 4/studies/c-walking-pending.html)  0x0b1429b0d862ac75910a78455e69613a2763ed9d7bc61d745eb95e056fb78800  FINALIZED FINISHED_WITH_ERROR  4 agree, 0 disagree, 1 idle  fee 0.000078628000001058
+PASS  CHECK names the first address again: refused, a page is read once per study  - 4 agree, 0 disagree, 1 idle  [EXPECTED] this address was already read for P3 as R4; a page is read once per study
+      [01:35:13] CHECK challenge(P3, 4/studies/c-walking-results.html)  0x692d975ab47847cf57ce9aeedc299eb9125c56db4c0a0d781be5c1ca112f1334  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078971750000823
+PASS  CHECK challenges P3 with the results report: demoted (DN), systolic pressure only among the secondary outcomes  - 3 agree, 0 disagree, 2 idle  {"reading":"R6","mask":"DN"}
+      [01:35:54] LAB settle(R6)  0xe0a5ed55e6db5505edc4a183f772eefc2588bcf6261ba9620e92bf06f9c6305e  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078636000000823
+PASS  LAB settles R6 at once, waiving its appeal: P3 flagged, 0.5 GEN to CHECK and 0.5 back to LAB  - 3 agree, 0 disagree, 2 idle  {"ok": true, "reading": "R6", "study": "P3", "final": "demoted", "settled_by": "waived", "forfeit": "500000000000000000", "forfeit_to": "0xe1d5154c35dd7e13614a5
+
+[01:35:54] ---- D: the windows, the views, the code, the money
+      [01:35:55] waiting 108 s, by the chain clock, for R1's appeal window to close
+      [01:38:24] STRANGER settle(R1)  0x01291b0ffea0ec8358be9c24ea7cdd609596384085eb64b8ab4d6102ece63708  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078634000001058
+PASS  STRANGER settles R1 after its appeal window: P4 verified, the bond back to LAB  - 4 agree, 0 disagree, 1 idle  {"ok": true, "reading": "R1", "study": "P4", "final": "faithful", "settled_by": "window", "forfeit": "0", "forfeit_to": "", "status": "verified"}
+      [01:38:25] waiting 697 s, by the chain clock, for P5's window to close
+      [01:50:51] STRANGER lapse(P5)  0x10cd55e773f84693b80f65296c4a338b3a2afcaca48fe6dfdaab681afa7023d8  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078630250000823
+PASS  STRANGER lapses P5 after its window: no verdict, the 1 GEN bond back to LAB  - 3 agree, 0 disagree, 2 idle  {"ok": true, "study": "P5", "status": "lapsed", "returned": "1000000000000000000", "researcher": "0xd62f8b7046daebd11f15bdc61da4c33dda4dba45"}
+PASS  study(P1): verified  - {"status":"verified","readings":1,"page_sha256":"035885809a11c68163cf41ee7e7c240d8fdf1875c4f3b2fed15b4b8b4840d16e"}
+PASS  study(P2): switched  - {"status":"switched","readings":1,"page_sha256":"9759dce40e7e5157e86e8ad720a78f9132648da96be93f4d896001027541d32e"}
+PASS  study(P3): demoted  - {"status":"demoted","readings":3,"page_sha256":"95c30037a665cc5ae2af2b3ce9946e9f8ba901566514ba37de6c89beb9198406"}
+PASS  study(P4): verified  - {"status":"verified","readings":1,"page_sha256":"cf05ff4d594f12fd3ad3ce9377f7bef5580be64dcd062a8afbcde9f63535ef6c"}
+PASS  study(P5): lapsed  - {"status":"lapsed","readings":0,"page_sha256":""}
+PASS  mark(P1): verified, bound to the sha256 of the paper's text  - {"study":"P1","status":"verified","verified":true,"flagged":false,"page_sha256":"035885809a11c68163cf41ee7e7c240d8fdf1875c4f3b2fed15b4b8b4840d16e","page_url":"https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/a-light-sleep.html","reading":"R2","researcher":"0xd62f8b7046daebd11f15bdc61da4c33dda4dba45","registered_at":1795742208,"settled_at":1795742833}
+PASS  mark(P2): flagged, outcome switched  - {"study":"P2","status":"switched","verified":false,"flagged":true,"page_sha256":"9759dce40e7e5157e86e8ad720a78f9132648da96be93f4d896001027541d32e","page_url":"https://raw.githubusercontent.com/hossein6191/prereg/8a6fae09dcaac4d221f4a2471f5d0f5b874dbbc4/studies/b-tutoring-maths.html","reading":"R3","researcher":"0xd62f8b7046daebd11f15bdc61da4c33dda4dba45","registered_at":1795742254,"settled_at":1795743009}
+PASS  readings_of(P3): unclear, repeat, demoted  - [["R4","unclear","UU"],["R5","repeat","UU"],["R6","demoted","DN"]]
+PASS  stats(): five studies, two verified, one switched, one demoted, one lapsed, six readings, two appeals, nothing held  - {"studies":5,"not_final":0,"verified":2,"switched":1,"demoted":1,"lapsed":1,"readings":6,"unclear":1,"repeats":1,"appeals":2,"overturned":0,"refused_payments":1,"held":"0","credit":"9000000000000000000","deposited":"9000000000000000000","withdrawn":"0","forfeited":"1500000000000000000","registry":"0xde299cd2140f8803fa519dc90f97e7a3f2f7c0c3","balance_owed":"9000000000000000000"}
+PASS  rules(): both questions word for word and the outcome table  - value,questions,meanings,askings,mask,outcomes,compared,page,not_asked,once,appeal,money,who,sizes,limits,untrusted
+PASS  the code deployed at 0xb345ed03F945A8dD0A86a4525782DB82163B4A90 is byte for byte contracts/prereg.py  - 68189 bytes, sha256 ff2a5b4d5af547e3748f8c3499512d4737cf918c43c8d5374e85273c0dd0cc55
+PASS  before the withdrawals the contract holds exactly what it owes: every credit, nothing held  - 9 GEN held, 9 owed
+      [01:52:06] LAB withdraw()  0x312e68f96d5e6449ba5f5bb863cf1199ccf99b23dc6c2ea265b696dcb82622c2  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000126305500001058
+PASS  LAB withdraws its 4.75 GEN of credit  - 4 agree, 0 disagree, 1 idle  fee 0.000126305500001058
+      [01:53:00] CHECK withdraw()  0xa9e5891e3e5e1cc3cd46c89b522c35afca3f274c62bca29dd6a81eb5d98543d7  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000126305500000823
+PASS  CHECK withdraws its 3.5 GEN of credit  - 3 agree, 0 disagree, 2 idle  fee 0.000126305500000823
+      [01:53:44] READER withdraw()  0x98909267b58a3d3f5f9beb6d5a99570ae8ad44f62ea30ffc9a829ef7afa8b83b  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000126305500000823
+PASS  READER withdraws its 0.75 GEN of credit  - 3 agree, 0 disagree, 2 idle  fee 0.000126305500000823
+      [01:54:29] STRANGER withdraw()  0xe4d79166b1ff14fa86b4ac595d354880b04caf808d9d43859e5f69321e4299ab  FINALIZED FINISHED_WITH_ERROR  4 agree, 0 disagree, 1 idle  fee 0.000078628000001058
+PASS  STRANGER withdraws with no credit: refused  - 4 agree, 0 disagree, 1 idle  [EXPECTED] this address holds no free credit
+PASS  the contract ends holding nothing and owing nothing  - 0 held, 0 owed
+PASS  the money table: LAB -1.25 GEN, CHECK +1.5, READER -0.25, REGISTRY 0, STRANGER 0, each less only the fees its own transactions were charged  - REGISTRY 0 (fees 0.000079164750000823)  LAB -1.25 (fees 0.001070579000011874)  CHECK 1.5 (fees 0.000756703500008112)  READER -0.25 (fees 0.000362870500003763)  STRANGER 0 (fees 0.000550404500006936)
+
+49 passed, 0 failed
+Prereg: 0xb345ed03F945A8dD0A86a4525782DB82163B4A90  https://explorer-studio.genlayer.com/address/0xb345ed03F945A8dD0A86a4525782DB82163B4A90
+transactions: 34 in 34 steps; sent a second time: none
+selfD              0x7083bf7c117ddf41fd2a23f9aac300cc1620c9346f874d88e9ad0cfe6e090cad 3 agree, 0 disagree, 2 idle  faithful RN  fp cf05ff4d594f12fd
+challengeA         0x0d4c78bb867c1c60bd15c1236c389bdaa0fa319544dedb518e29e2ec288e1821 3 agree, 0 disagree, 2 idle  faithful RN  fp 035885809a11c681
+readerAppealA      0xe1d4c16aa5b9293889c568e828ba5226656f16961f33ca411943f7604280f071 3 agree, 0 disagree, 2 idle  upheld RN
+challengeB         0x15fe9ce0fc142bc155036bc6cff8b425a99d9ceddc384d4b34806501fd1b6547 3 agree, 0 disagree, 2 idle  switched DS  fp 9759dce40e7e5157
+labAppealB         0x6400320b708d355f957b5bb310ebcdb447a40e358dfbf3e762484a45016147b8 3 agree, 1 disagree, 1 idle  upheld DS
+challengeCpending  0x6d184a31a097833b8e9251a5852a1cc5b54934aa3db88c3343a2a72d4b2411b1 3 agree, 2 disagree, 0 idle  unclear UU  fp 5264eab3874b7b94
+challengeCmirror   0x557e81a4a18d728320b0522f868e96404a1c4dea5320ebc2c7def58a56abd675 3 agree, 1 disagree, 1 idle  repeat UU  fp 5264eab3874b7b94
+challengeCresults  0x692d975ab47847cf57ce9aeedc299eb9125c56db4c0a0d781be5c1ca112f1334 3 agree, 0 disagree, 2 idle  demoted DN  fp 95c30037a665cc5a
+record: state-record.json (next to the state file; it carries no key)
+
+exit 0
