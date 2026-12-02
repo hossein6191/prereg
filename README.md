@@ -146,11 +146,48 @@ Every study, venue and number in them is invented.
 - **Not truth.** The network judges whether the page reports the registered outcome as primary. It does not
   judge whether the findings are true or the statistics sound.
 
+## The site
+
+`web/` is the site: Next.js 16, genlayer-js 2.0.0, deployed with `web` as its root directory. It looks like a
+laboratory notebook, and every study is a page of it.
+
+- **Front page**: the problem, the method in one minute, live counts from `stats()`, and the demo lab.
+- **The register**: every study, newest first, with its stamp (as preregistered, outcome switched, primary
+  demoted, open, in the appeal window, lapsed).
+- **A study's page**: the preregistration as entered, the mark once settled (`mark()`: the verdict and the
+  page's sha256), what the visitor may do now (challenge, self-report, appeal, settle, lapse, by role and by the
+  chain's clock), and every reading with its mask in words, the page's sha256 and who got what.
+- **My notebook**: the visitor's credit (deposit and withdraw), studies and readings. **New entry**: the
+  researcher's path. **Method**: `rules()`, word for word.
+
+Every wallet write and every demo write carries the fees quoted by `estimateTransactionFees()`. A transaction
+counts as done once it is FINALIZED and carries its execution result. Every wait says what is happening, how
+long, whether the visitor must act, whether they can leave, and where their money is.
+
+**The demo lab.** The server holds one throwaway Studio key in `DEMO_KEY` and derives the lab's account from
+it. On "Open fresh demo studies" the lab preregisters study A to D, word for word as in the smoke run, under the
+pinned `studies/` prefix with a 1 GEN bond and a six-hour window. It keeps itself funded from Studio's faucet and
+deposits its own credit. It signs only `deposit`, `register` with those fixed fields, and `self_report` of study
+D's own page. It never signs anything a visitor typed. `GET /api/demo/status` says whether it is online and which
+studies are the current set. On each demo study, the page lists the demonstration pages with the reading the
+network should reach, so one visitor wallet can walk the whole story: B is switched and the bond goes to the
+visitor, A is faithful and the stake goes to the lab (appealable for 15 minutes), and C goes unclear, then
+repeat, then demoted.
+
+```bash
+cd web
+npm ci
+npm run test:site    # pure helpers: fee quote, isDone, the copy for every state and role, the demo script
+npm run typecheck && npm run lint && npm run build
+DEMO_KEY=0x... npm start
+```
+
 ## What is in this repository
 
 | path | what |
 |---|---|
 | `contracts/prereg.py` | the contract, GenVM v0.4 |
+| `web/` | the site, with the demo lab's server routes |
 | `studies/` | the fictional results pages the validators read, pinned to a commit |
 | `tests/test_pure.py` | the offline suite: a stub of the v0.4 runtime and a simulator that gives every node its own web and model |
 | `tests/MUTATIONS.md` | 120 defences removed one by one, and the test that caught each |

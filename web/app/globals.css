@@ -1,0 +1,412 @@
+@import "tailwindcss";
+
+/* A laboratory notebook: a marbled cover, sewn graph-paper pages, ink entries, pencil margin notes, rubber
+   stamps for the verdict and label-maker tape for the buttons. */
+
+@theme {
+  --color-cover: #18191b;
+  --color-paper: #f5f8f1;
+  --color-paper-2: #ebf1e6;
+  --color-grid: #3f8f7a;
+  --color-ink: #1b2a4a;
+  --color-ink-2: #3e4b66;
+  --color-ink-3: #6f7a8e;
+  --color-pencil: #5f636b;
+  --color-ok: #1f7a4a;
+  --color-no: #b3261e;
+  --color-warn: #b25d12;
+  --color-wait: #4d43a8;
+  --color-tape: #1f4c9c;
+  --color-tape-red: #a8241d;
+  --color-tape-black: #1d1d1f;
+  --color-hl: #f6ea6a;
+  --color-label: #fbfbf6;
+
+  --font-head: var(--font-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-atkinson), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-dm-mono), ui-monospace, monospace;
+  --font-hand: var(--font-patrick), "Comic Sans MS", cursive;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    /* the marbled composition-book cover: black with white flecks and veins */
+    background-color: var(--color-cover);
+    background-image:
+      radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.16) 0 1.2px, transparent 1.8px),
+      radial-gradient(circle at 63% 41%, rgba(255, 255, 255, 0.12) 0 1.6px, transparent 2.2px),
+      radial-gradient(circle at 37% 77%, rgba(255, 255, 255, 0.14) 0 1px, transparent 1.6px),
+      radial-gradient(circle at 85% 66%, rgba(255, 255, 255, 0.1) 0 2px, transparent 2.8px),
+      radial-gradient(ellipse 18px 6px at 48% 12%, rgba(255, 255, 255, 0.09), transparent 70%),
+      radial-gradient(ellipse 10px 26px at 22% 52%, rgba(255, 255, 255, 0.07), transparent 70%),
+      radial-gradient(ellipse 30px 8px at 76% 88%, rgba(255, 255, 255, 0.08), transparent 70%);
+    background-size: 37px 41px, 53px 47px, 29px 31px, 71px 67px, 89px 97px, 61px 79px, 113px 101px;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-head);
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+  }
+  a {
+    text-underline-offset: 3px;
+  }
+  :focus-visible {
+    outline: 2.5px solid var(--color-tape);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* ---- the page: graph paper sewn into the binding on the left ---------------------------------- */
+  .sheet {
+    position: relative;
+    background-color: var(--color-paper);
+    background-image:
+      linear-gradient(to right, rgba(63, 143, 122, 0.2) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(63, 143, 122, 0.2) 1px, transparent 1px),
+      linear-gradient(to right, rgba(63, 143, 122, 0.085) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(63, 143, 122, 0.085) 1px, transparent 1px);
+    background-size: 40px 40px, 40px 40px, 8px 8px, 8px 8px;
+    background-position: -1px -1px;
+    box-shadow:
+      0 0 0 1px rgba(0, 0, 0, 0.35),
+      0 30px 40px -24px rgba(0, 0, 0, 0.8),
+      inset 18px 0 22px -16px rgba(27, 42, 74, 0.28);
+  }
+  /* the stitches of the binding */
+  .sheet::before {
+    content: "";
+    position: absolute;
+    top: 14px;
+    bottom: 14px;
+    left: 7px;
+    width: 0;
+    border-left: 2px dashed rgba(27, 42, 74, 0.28);
+  }
+  /* a plain card on the page: a pasted-in slip */
+  .slip {
+    background: #fffffb;
+    border: 1px solid rgba(27, 42, 74, 0.22);
+    box-shadow: 0 1px 0 rgba(27, 42, 74, 0.08), 0 8px 14px -12px rgba(27, 42, 74, 0.5);
+  }
+  /* a strip of clear tape holding a slip on the page */
+  .taped {
+    position: relative;
+  }
+  .taped::after {
+    content: "";
+    position: absolute;
+    top: -9px;
+    left: 50%;
+    width: 84px;
+    height: 20px;
+    transform: translateX(-50%) rotate(-2deg);
+    background: rgba(240, 236, 210, 0.66);
+    border-left: 1px dashed rgba(0, 0, 0, 0.08);
+    border-right: 1px dashed rgba(0, 0, 0, 0.08);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  }
+
+  /* ---- the printed boxes at the top of a lab-notebook page ------------------------------------ */
+  .pagebox {
+    border: 1.5px solid var(--color-ink);
+    background: var(--color-paper);
+  }
+  .pagebox-label {
+    font-family: var(--font-head);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-ink-2);
+  }
+  .form-label {
+    font-family: var(--font-head);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-ink-2);
+  }
+  /* a written-in value on a printed line */
+  .filled {
+    border-bottom: 1.5px solid rgba(27, 42, 74, 0.45);
+    padding-bottom: 2px;
+  }
+
+  /* ---- pencil margin notes ---------------------------------------------------------------------- */
+  .hand {
+    font-family: var(--font-hand);
+    color: var(--color-pencil);
+    line-height: 1.3;
+  }
+  .margin-note {
+    font-family: var(--font-hand);
+    color: var(--color-pencil);
+    font-size: 17px;
+    line-height: 1.25;
+    transform: rotate(-1.5deg);
+  }
+  /* a highlighter stroke behind a word */
+  .hl {
+    background: linear-gradient(100deg, transparent 0 2%, rgba(246, 234, 106, 0.85) 3% 96%, transparent 97%);
+    padding: 0 0.15em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  /* ---- rubber stamps ---------------------------------------------------------------------------- */
+  .stamp {
+    --stamp: var(--color-ink-2);
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 6px 12px 5px;
+    border: 3px double var(--stamp);
+    border-radius: 6px;
+    color: var(--stamp);
+    font-family: var(--font-head);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    line-height: 1.05;
+    transform: rotate(-4deg);
+    mix-blend-mode: multiply;
+    opacity: 0.92;
+    -webkit-mask-image: repeating-linear-gradient(35deg, #000 0 2px, rgba(0, 0, 0, 0.78) 2px 3px, #000 3px 7px);
+    mask-image: repeating-linear-gradient(35deg, #000 0 2px, rgba(0, 0, 0, 0.78) 2px 3px, #000 3px 7px);
+  }
+  .stamp-sub {
+    font-size: 0.48em;
+    letter-spacing: 0.18em;
+    font-weight: 600;
+    margin-top: 2px;
+  }
+  .stamp-ok {
+    --stamp: var(--color-ok);
+  }
+  .stamp-no {
+    --stamp: var(--color-no);
+  }
+  .stamp-warn {
+    --stamp: var(--color-warn);
+  }
+  .stamp-wait {
+    --stamp: var(--color-wait);
+  }
+  .stamp-plain {
+    --stamp: var(--color-ink-3);
+  }
+
+  /* ---- label-maker tape buttons: embossed white capitals on coloured tape ---------------------- */
+  .tape {
+    --tape: var(--color-tape);
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 6px 16px;
+    background: var(--tape);
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0.12));
+    color: #f8f8f4;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-shadow: 0 1px 0 rgba(0, 0, 0, 0.45), 0 -1px 0 rgba(255, 255, 255, 0.18);
+    clip-path: polygon(0 4px, 4px 0, calc(100% - 4px) 0, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 0 calc(100% - 4px));
+    box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    transition: transform 80ms ease, filter 120ms ease;
+    text-align: center;
+  }
+  .tape:hover {
+    filter: brightness(1.08);
+  }
+  .tape:active {
+    transform: translateY(1px);
+  }
+  .tape:disabled {
+    cursor: not-allowed;
+    filter: grayscale(0.85) brightness(1.25);
+    opacity: 0.6;
+  }
+  .tape-red {
+    --tape: var(--color-tape-red);
+  }
+  .tape-black {
+    --tape: var(--color-tape-black);
+  }
+  .tape-green {
+    --tape: var(--color-ok);
+  }
+  .tape-sm {
+    min-height: 32px;
+    padding: 3px 11px;
+    font-size: 12px;
+    letter-spacing: 0.13em;
+  }
+  /* a pencilled box: the quiet action */
+  .pencil-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 4px 12px;
+    border: 1.5px solid var(--color-ink-2);
+    border-radius: 3px 5px 4px 6px;
+    background: rgba(255, 255, 255, 0.55);
+    color: var(--color-ink);
+    font-family: var(--font-head);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .pencil-btn:hover {
+    background: #fff;
+  }
+  .pencil-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  /* ---- the notebook's index tabs (the navigation) ---------------------------------------------- */
+  .tab {
+    display: inline-block;
+    padding: 7px 14px 9px;
+    border-radius: 8px 8px 0 0;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 13.5px;
+    letter-spacing: 0.04em;
+    color: var(--color-ink);
+    box-shadow: inset 0 -6px 8px -6px rgba(0, 0, 0, 0.35);
+    white-space: nowrap;
+  }
+  .tab[aria-current="page"] {
+    box-shadow: none;
+    transform: translateY(2px);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+
+  /* ---- the composition-book label on the cover ------------------------------------------------- */
+  .cover-label {
+    background: var(--color-label);
+    border-radius: 12px;
+    box-shadow: 0 0 0 3px var(--color-label), 0 0 0 4.5px #1b1b1b, 0 6px 16px rgba(0, 0, 0, 0.5);
+  }
+
+  /* ---- inputs written on the page ---------------------------------------------------------------- */
+  .field {
+    width: 100%;
+    border: 0;
+    border-bottom: 1.5px solid rgba(27, 42, 74, 0.5);
+    background: rgba(255, 255, 255, 0.5);
+    padding: 6px 8px;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    color: var(--color-ink);
+    border-radius: 2px 2px 0 0;
+  }
+  .field:focus {
+    outline: none;
+    background: #fff;
+    border-bottom-color: var(--color-tape);
+  }
+  textarea.field {
+    background-image: repeating-linear-gradient(transparent 0 25px, rgba(27, 42, 74, 0.18) 25px 26px);
+    line-height: 26px;
+    resize: vertical;
+  }
+
+  /* ---- the well plate a transaction fills in ----------------------------------------------------- */
+  .well {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(27, 42, 74, 0.45);
+    background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.9), rgba(220, 228, 222, 0.6));
+  }
+  .well-on {
+    background: radial-gradient(circle at 35% 30%, #6ea3ff, var(--color-tape) 70%);
+    border-color: var(--color-tape);
+  }
+  .well-now {
+    border-style: dashed;
+    border-color: var(--color-tape);
+    animation: fill 1.4s ease-in-out infinite;
+  }
+  .well-warn {
+    background: radial-gradient(circle at 35% 30%, #ffc98a, var(--color-warn) 70%);
+    border-color: var(--color-warn);
+  }
+  .vote {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(27, 42, 74, 0.4);
+  }
+  .vote-agree {
+    background: var(--color-ok);
+    border-color: var(--color-ok);
+  }
+  .vote-disagree {
+    background: var(--color-no);
+    border-color: var(--color-no);
+  }
+  .vote-idle {
+    background: #c7ccd3;
+  }
+
+  /* tally marks for the live counts */
+  .tally {
+    font-family: var(--font-hand);
+    letter-spacing: 0.08em;
+    color: var(--color-ink);
+  }
+
+  .mono {
+    font-family: var(--font-mono);
+  }
+  .head {
+    font-family: var(--font-head);
+  }
+  .link {
+    color: var(--color-tape);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+  }
+  .link:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+@keyframes fill {
+  0%,
+  100% {
+    background: radial-gradient(circle at 35% 30%, #fff, rgba(110, 163, 255, 0.25));
+  }
+  50% {
+    background: radial-gradient(circle at 35% 30%, #fff, rgba(110, 163, 255, 0.7));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .well-now {
+    animation: none;
+  }
+}
