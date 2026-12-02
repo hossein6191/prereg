@@ -1,6 +1,6 @@
 // The demo lab's rate limit: one attempt per key every few seconds, at most twelve attempts a minute in all,
 // and a hold while the lab's last transaction is still going through.
-// still going through. Pure, so node runs it in tests/unit; the server keeps one limiter for as long
+// Pure, so node runs it in tests/unit; the server keeps one limiter for as long
 // as its process lives.
 
 export type LimitAnswer = { ok: true } | { ok: false; retryAfter: number };

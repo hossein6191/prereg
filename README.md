@@ -174,6 +174,13 @@ network should reach, so one visitor wallet can walk the whole story: B is switc
 visitor, A is faithful and the stake goes to the lab (appealable for 15 minutes), and C goes unclear, then
 repeat, then demoted.
 
+Checked on Studio on 2 December 2026 with the built site and a throwaway visitor account: "Open fresh demo
+studies" entered P6 to P9 (A to D, the lab's own deposit first), the visitor challenged P7 with the tutoring report
+(`DS`, switched, [0xf13a03ea…](https://explorer-studio.genlayer.com/tx/0xf13a03ea7c07075862f6d47afd0436fd42250b93863cb635abf0a4250feb189a))
+and P6 with the sleep article (`RN`, faithful, [0x9c1afcc9…](https://explorer-studio.genlayer.com/tx/0x9c1afcc9f3dedaa561cffb63cf3d67111735c383f8877522054443deb57d0da0)),
+then settled P7 after its window: the 1 GEN bond went to the visitor
+([0x145b4114…](https://explorer-studio.genlayer.com/tx/0x145b41145b68220ff7851e248ab2aa742d5461c2785c016ba787ddfd5854b3f8)).
+
 ```bash
 cd web
 npm ci
