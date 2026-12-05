@@ -87,16 +87,25 @@ export function GuideBox({ guide, title = "Observation", className }: { guide: G
   );
 }
 
-/** "Reading the register…", or the network error with a retry. Never "no data" for a failed read. */
+/**
+ * "Reading the register…". A failed read is never "no data": the note says Studio is busy and reads
+ * again by itself every 10 s, so a visitor never has to press anything to get the page back.
+ */
 export function ReadNote({ loading, error, retry, what = "the register" }: { loading: boolean; error: string; retry: () => void; what?: string }) {
+  const again = React.useRef(retry);
+  React.useEffect(() => {
+    again.current = retry;
+  });
+  React.useEffect(() => {
+    if (!error) return;
+    const t = setTimeout(() => again.current(), 10_000);
+    return () => clearTimeout(t);
+  }, [error]);
   if (error)
     return (
-      <div className="slip flex flex-wrap items-center gap-3 px-4 py-3 text-[15px]" role="alert">
-        <span>Could not read {what} from Studio just now ({error}). Nothing is lost: the register is on chain.</span>
-        <button type="button" className="pencil-btn" onClick={retry}>
-          Try again
-        </button>
-      </div>
+      <p className="hand animate-pulse text-[18px]" role="status">
+        Studio is busy; reading {what} again in a few seconds. Nothing is lost, and you do not need to do anything.
+      </p>
     );
   if (loading) return <p className="hand animate-pulse text-[18px]">Reading {what} from the chain…</p>;
   return null;

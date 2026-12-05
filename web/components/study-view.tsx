@@ -120,6 +120,15 @@ export function StudyView({ id }: { id: string }) {
 
       <Entry margin={now ? <>Now<br />{clock(now)}</> : "Now"}>
         <EntryTitle>Where it stands</EntryTitle>
+        {letter && !study.takingReadings && !pending && (
+          <p className="slip mb-3 px-4 py-3 text-[15px]" role="note">
+            This demo study is finished, so it takes no more challenges. To try it yourself, follow the six steps on the{" "}
+            <Link className="link font-semibold" href="/#demo">
+              front page
+            </Link>
+            : they give you a fresh study.
+          </p>
+        )}
         {now > 0 && <GuideBox guide={studyGuide(study, current, w.address, now)} />}
         <Actions study={study} current={pending} readings={readings} credit={credit.data ?? 0n} now={now} letter={letter} labOnline={!!demo.data?.online} refresh={r.refresh} />
       </Entry>

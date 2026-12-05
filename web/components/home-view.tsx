@@ -3,9 +3,9 @@
 import * as React from "react";
 import Link from "next/link";
 
-import { DemoPanel } from "@/components/demo-panel";
 import { useAfterTx, useRead } from "@/components/hooks";
 import { Entry, EntryTitle, MarginNote, PageHead, ReadNote, Stamp, Tally } from "@/components/notebook";
+import { TryGuide } from "@/components/try-guide";
 import { readStats } from "@/lib/chain";
 import { gen } from "@/lib/format";
 
@@ -16,6 +16,14 @@ export function HomeView() {
   return (
     <>
       <PageHead title="Did the paper report the outcome it promised?" kicker="A register of primary outcomes, written down before the data, with a bond on each. The network reads the results page and says whether the promise was kept." page="1" date="front page" />
+
+      <Entry margin={<>Try it<br />step by step</>} id="demo">
+        <EntryTitle>Try it in six steps</EntryTitle>
+        <p className="mb-3 max-w-[62ch] text-[15.5px]">
+          You play a checker who catches a study that switched its outcome, and you are paid its bond. One wallet, test GEN only, about 20 minutes, most of it waiting. Each step ticks itself off; do the one marked <em>you are here</em>.
+        </p>
+        <TryGuide />
+      </Entry>
 
       <Entry margin={<>The problem</>}>
         <EntryTitle>Outcome switching</EntryTitle>
@@ -98,10 +106,6 @@ export function HomeView() {
         )}
       </Entry>
 
-      <Entry margin={<>Try it<br />with one wallet</>} id="demo">
-        <EntryTitle>The demonstration</EntryTitle>
-        <DemoPanel />
-      </Entry>
     </>
   );
 }

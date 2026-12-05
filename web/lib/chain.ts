@@ -46,17 +46,65 @@ export const invalidateReads = () => {
 type Fresh = { fresh?: boolean };
 export type Arg = string | number | bigint;
 
+/** The views the site's own /api/view route will read for a browser; nothing else is forwarded. */
+export const VIEW_FNS = new Set(["study", "reading", "stats", "credit", "rules", "studies", "studies_of", "readings_of", "readings_by"]);
+
+const toJson = (raw: unknown): string =>
+  typeof raw === "string"
+    ? raw
+    : JSON.stringify(raw, (_k, v) => (typeof v === "bigint" ? v.toString() : v instanceof Map ? Object.fromEntries(v) : v));
+
+/**
+ * One view, read straight from Studio. Used on the server only: the browser asks /api/view instead,
+ * because Studio allows about 30 contract reads a minute from one client and a page needs more.
+ * A rate-limited read waits out Studio's cooldown and tries again, up to four times.
+ */
+export async function viewOnServer(fn: string, args: Arg[]): Promise<string> {
+  const address = contractAddress();
+  for (let i = 0; ; i++) {
+    try {
+      const raw = await withRetry(() => reader().readContract({ address: address as Address, functionName: fn, args: args as never }), {
+        bucket: "gen",
+        giveUp: isMissingMethodError,
+      });
+      return toJson(raw);
+    } catch (e) {
+      if (i >= 3 || !(e instanceof Error) || e.message !== RATE_LIMITED) throw e;
+      await waitForCooldown("gen");
+    }
+  }
+}
+
+// A per-tab nonce, so reads after this tab's own transaction skip answers the shared cache still holds.
+const tabNonce = Math.random().toString(36).slice(2, 8);
+/** Pauses between a browser's tries of /api/view: about a minute in all before a read is called failed. */
+const VIEW_RETRY_MS = [1500, 3000, 5000, 8000, 12000, 15000, 15000];
+
+async function viewInBrowser(fn: string, args: Arg[], bust: boolean): Promise<unknown> {
+  const q = new URLSearchParams({ fn, args: JSON.stringify(args.map((a) => (typeof a === "bigint" ? Number(a) : a))) });
+  if (moved) q.set("v", `${tabNonce}-${moved}`);
+  if (bust) q.set("t", String(Date.now()));
+  for (let i = 0; ; i++) {
+    try {
+      const res = await fetch(`/api/view?${q}`);
+      if (res.ok) return await res.text();
+      if (res.status === 404 || res.status === 400) throw new Error(NETWORK_ERROR);
+    } catch (e) {
+      if (e instanceof Error && e.message === NETWORK_ERROR) throw e;
+    }
+    if (i >= VIEW_RETRY_MS.length) throw new Error(NETWORK_ERROR);
+    await sleep(VIEW_RETRY_MS[i]);
+  }
+}
+
 async function view(fn: string, args: Arg[] = [], opts: Fresh = {}): Promise<unknown> {
   const address = contractAddress();
   const key = `${address.toLowerCase()}|${fn}|${args.map(String).join("|")}`;
   if (opts.fresh) views.forget(key);
   try {
-    const raw = await views.get(key, () =>
-      withRetry(() => reader().readContract({ address: address as Address, functionName: fn, args: args as never }), { bucket: "gen", giveUp: isMissingMethodError }),
-    );
+    const raw = await views.get(key, () => (onServer ? viewOnServer(fn, args) : viewInBrowser(fn, args, !!opts.fresh)));
     return asRow(raw);
-  } catch (e) {
-    if (e instanceof Error && e.message === RATE_LIMITED) throw e;
+  } catch {
     throw new Error(NETWORK_ERROR);
   }
 }
